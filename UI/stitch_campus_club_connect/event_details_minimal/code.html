@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Ethics Seminar | ClubFlow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#fe8983",
+                    "on-primary-fixed": "#373f54",
+                    "tertiary": "#526073",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "surface-tint": "#565e74",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "surface-container": "#e8eff3",
+                    "on-secondary-container": "#435368",
+                    "on-tertiary-container": "#414f62",
+                    "primary-container": "#dae2fd",
+                    "surface-container-highest": "#d9e4ea",
+                    "outline-variant": "#a9b4b9",
+                    "background": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "primary-dim": "#4a5268",
+                    "inverse-on-surface": "#9a9d9f",
+                    "tertiary-container": "#cfdef5",
+                    "surface-container-low": "#f0f4f7",
+                    "primary": "#565e74",
+                    "on-primary": "#f7f7ff",
+                    "inverse-surface": "#0b0f10",
+                    "surface-bright": "#f7f9fb",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-primary-container": "#4a5167",
+                    "on-secondary": "#f7f9ff",
+                    "error-dim": "#4e0309",
+                    "tertiary-fixed": "#cfdef5",
+                    "surface-variant": "#d9e4ea",
+                    "on-error-container": "#752121",
+                    "on-secondary-fixed": "#314055",
+                    "secondary": "#506076",
+                    "on-surface-variant": "#566166",
+                    "surface-dim": "#cfdce3",
+                    "surface": "#f7f9fb",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "on-surface": "#2a3439",
+                    "primary-fixed": "#dae2fd",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "secondary-dim": "#44546a",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#9f403d",
+                    "tertiary-dim": "#465467",
+                    "on-primary-fixed-variant": "#535b71",
+                    "on-error": "#fff7f6",
+                    "secondary-container": "#d3e4fe",
+                    "outline": "#717c82",
+                    "inverse-primary": "#dae2fd",
+                    "on-tertiary": "#f7f9ff",
+                    "surface-container-high": "#e1e9ee",
+                    "on-background": "#2a3439"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-spacing { letter-spacing: -0.04em; }
+        .label-spacing { letter-spacing: 0.05em; }
+        .ghost-border { border: 0.5px solid rgba(169, 180, 185, 0.2); }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-slate-50 dark:bg-slate-950 sticky top-0 z-50 shadow-sm border-b border-slate-200/50 dark:border-slate-800/50 flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-8">
+<span class="text-lg font-semibold tracking-tighter text-slate-900 dark:text-slate-50">ClubFlow</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-slate-500 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors px-3 py-1 rounded" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors px-3 py-1 rounded" href="#">Members</a>
+<a class="text-slate-900 dark:text-slate-50 font-medium font-sans text-sm tracking-tight" href="#">Events</a>
+<a class="text-slate-500 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors px-3 py-1 rounded" href="#">Finances</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">settings</span>
+</div>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant/20" data-alt="Close-up portrait of a professional man in a minimalist studio setting with soft directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBmRNkCJwdJ4bvtjLQ_AmhIiM0Y7SkJtmK2Z_rCPovHKCPbaOUP0JUxY-50UDrps7BNQDePtJj0MHVW0D-vQHHPtmd2T1wtlfNwX7DlweMr5H8nkVB3dKkJv-Mewv27cD-Z0LxtmWCVIoTtLTOvsaWexfYMcyB2Npin4tYIiRcjmKRCrbZADIfr_UHPwuS6Hw2xrAYHiSox_FdjFOQuysIxx75sCfVGZ9TAMUW3e69vwuXZHtwRSEZaTvzmo0fDJ8SkhyPoqYt3Dg"/>
+</div>
+</header>
+<main class="flex-grow max-w-7xl mx-auto w-full px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Content -->
+<div class="lg:col-span-8 space-y-12">
+<!-- Hero Header Section -->
+<section class="space-y-6">
+<div class="space-y-2">
+<span class="text-label-sm uppercase label-spacing text-on-surface-variant font-medium">Seminar Series / 2024</span>
+<h1 class="text-5xl font-bold editorial-spacing text-on-surface leading-tight">AI Ethics Seminar: The Invisible Hand in the Machine</h1>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<div class="flex flex-col gap-1 p-4 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">calendar_today</span>
+<span class="text-label-sm uppercase label-spacing text-on-surface-variant">Date</span>
+<span class="text-body-md font-medium">November 14, 2024</span>
+</div>
+<div class="flex flex-col gap-1 p-4 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">schedule</span>
+<span class="text-label-sm uppercase label-spacing text-on-surface-variant">Time</span>
+<span class="text-body-md font-medium">18:00 — 20:30 GMT</span>
+</div>
+<div class="flex flex-col gap-1 p-4 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">location_on</span>
+<span class="text-label-sm uppercase label-spacing text-on-surface-variant">Location</span>
+<span class="text-body-md font-medium">Main Hall &amp; Virtual Stream</span>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-md font-medium text-sm transition-opacity active:opacity-80">
+                        RSVP for this event
+                    </button>
+<button class="text-primary hover:bg-surface-container-high px-6 py-3 rounded-md font-medium text-sm transition-colors">
+                        Add to Calendar
+                    </button>
+</div>
+</section>
+<!-- Description -->
+<section class="space-y-4">
+<h3 class="text-xl font-semibold editorial-spacing border-l-2 border-primary pl-4">About the Event</h3>
+<div class="text-on-surface-variant leading-relaxed space-y-4">
+<p>As artificial intelligence becomes increasingly integrated into our socio-economic fabric, the ethical implications of automated decision-making reach beyond code. This seminar explores the intersection of algorithmic transparency, bias mitigation, and human accountability.</p>
+<p>We will delve into the philosophical foundations of machine learning ethics and discuss practical frameworks for club members to implement responsible AI practices in their own professional domains. The evening includes a keynote address followed by a moderated panel discussion and networking.</p>
+</div>
+</section>
+<!-- Speaker Profile Bento -->
+<section class="space-y-6">
+<h3 class="text-xl font-semibold editorial-spacing">Featured Speakers</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest ghost-border p-6 rounded-xl flex flex-col gap-4">
+<img alt="Speaker profile" class="w-20 h-20 rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional woman in business attire looking confidently at camera in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-b3LXOQK8RQY9ThniQRB4E07QFFf55ord5jKqR0CbXpCjU35xxq0YBGph4d1Ty83rcCRJP4y4NxUa3iKAj14haM6GQxhF5sDeHwllboy6PNYnSXYcB5t2lS0tzmTTBNNdsSiKEW03gT0IUu74fC8iZKIJ2MUVZJIQ1aUYd0kQIlz6KBgtHk86YycvnRcXyXpnlV_W8zWFj8yRN788SZJTd-zqOIPZDfrjhmwQUboLsv94_GWgcOdskebNs8fStq3Tkuk856h_Wsk"/>
+<div>
+<h4 class="text-lg font-bold">Dr. Elena Vance</h4>
+<p class="text-sm text-on-surface-variant">Head of Ethic Research at Cyberdyne</p>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Pioneer in algorithmic bias detection with over 15 years of experience in cognitive computing and social impact studies.</p>
+</div>
+<div class="bg-surface-container-lowest ghost-border p-6 rounded-xl flex flex-col gap-4">
+<img alt="Speaker profile" class="w-20 h-20 rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Middle-aged man with glasses and a thoughtful expression, warm afternoon sunlight, intellectual atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMaSQm-WHS3Vm0nzreIVnGHP_kYRN5BzWQGUuwN7LJJ6k22qf2KoNXyiwtMNkCUygmPqOLXcdRrExQ56J0EM7EN9lDjB33W3DNoD-2ZjXjDrdHRAJ4Z9_w0i-IXgL3m7Ocw-D49EW28B7KPEC_yuxMG3Cm0bC6_KVvOZr7F_ocOAgiLsL83bmpYQfL5x9TYNjbTbtev6XfEXCZQMAZXCdFIDQKpGq9yRmN0IlwainKb01_0kKQrrQxgNOGkQgTs6Djn5Meez9sGyU"/>
+<div>
+<h4 class="text-lg font-bold">Marcus Thorne</h4>
+<p class="text-sm text-on-surface-variant">Policy Director, Open AI Alliance</p>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Specializes in the regulatory landscape of emerging technologies and international standards for AI safety.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Sidebar -->
+<aside class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-low p-8 rounded-2xl space-y-6">
+<h3 class="text-label-sm uppercase label-spacing text-on-surface-variant font-semibold">Event Logistics</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">map</span>
+<div class="text-sm">
+<p class="font-semibold">The Nexus Plaza</p>
+<p class="text-on-surface-variant">42 Innovation Way, Floor 4<br/>London, EC1A 1BB</p>
+<a class="text-primary underline mt-2 inline-block" href="#">View on Map</a>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">group</span>
+<div class="text-sm">
+<p class="font-semibold">Capacity</p>
+<p class="text-on-surface-variant">120 Attendees (45 spots left)</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">confirmation_number</span>
+<div class="text-sm">
+<p class="font-semibold">Entry</p>
+<p class="text-on-surface-variant">Member access only. Guest passes available upon request.</p>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/10">
+<img alt="Map location" class="w-full h-32 object-cover rounded-lg" data-alt="A stylized minimalist map of a city center with thin lines and a soft monochromatic slate color scheme" data-location="London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASg5pZ0icwo4WHQWOOeuBsFOEuoxr1H166Cy_cAIEdu6krj0r5MJHaYlCNi6-S0Wvs5k5-D56zQrg1YF7WfPNuNd2ptjMBouaYfQAeitBUIoumKI8inABuBz5GjSr2KkE4vrk9H5n__aKkFzg1hYWJCtAbneTXbr-CEBbwR25-DmTSCY8O4Ef7h3TWGLeyAhKD5XCC3KwE_SWcfyeqFg73G_MnlLiVXnCi_L-kTgLYW7xNOR8iNygva-C0S2G-UTJQiLCbdoEbbGg"/>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-label-sm uppercase label-spacing text-on-surface-variant font-semibold">Related Events</h3>
+<div class="space-y-4">
+<a class="group block p-4 bg-surface-container-lowest ghost-border rounded-lg hover:bg-surface-container-high transition-colors" href="#">
+<span class="text-xs text-on-surface-variant">Dec 02</span>
+<h4 class="font-medium text-sm group-hover:text-primary">Data Privacy Workshop</h4>
+</a>
+<a class="group block p-4 bg-surface-container-lowest ghost-border rounded-lg hover:bg-surface-container-high transition-colors" href="#">
+<span class="text-xs text-on-surface-variant">Dec 09</span>
+<h4 class="font-medium text-sm group-hover:text-primary">Club Winter Gala 2024</h4>
+</a>
+<a class="group block p-4 bg-surface-container-lowest ghost-border rounded-lg hover:bg-surface-container-high transition-colors" href="#">
+<span class="text-xs text-on-surface-variant">Jan 15</span>
+<h4 class="font-medium text-sm group-hover:text-primary">Quantum Computing Intro</h4>
+</a>
+</div>
+</div>
+<div class="p-6 border border-dashed border-outline-variant rounded-xl text-center space-y-4">
+<p class="text-sm text-on-surface-variant">Can't make it in person?</p>
+<button class="w-full py-2 border border-primary text-primary rounded-md text-sm font-medium hover:bg-primary hover:text-on-primary transition-all">
+                    Register for Live Stream
+                </button>
+</div>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-8 border-t border-slate-200/50 dark:border-slate-800/50 flex justify-between items-center px-12 mt-auto">
+<div class="flex items-center gap-6">
+<span class="text-slate-400 dark:text-slate-600 font-sans text-xs tracking-normal">© 2024 ClubFlow Systems</span>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-400 dark:text-slate-500 font-sans text-xs hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Privacy</a>
+<a class="text-slate-400 dark:text-slate-500 font-sans text-xs hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Terms</a>
+<a class="text-slate-400 dark:text-slate-500 font-sans text-xs hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Support</a>
+</div>
+</footer>
+</body></html>

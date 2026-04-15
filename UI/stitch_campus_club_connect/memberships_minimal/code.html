@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Club Hub | Memberships</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#fe8983",
+                    "on-primary-container": "#4a5167",
+                    "inverse-on-surface": "#9a9d9f",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "surface-dim": "#cfdce3",
+                    "tertiary-fixed": "#cfdef5",
+                    "on-error-container": "#752121",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "secondary-fixed": "#d3e4fe",
+                    "secondary-container": "#d3e4fe",
+                    "outline-variant": "#a9b4b9",
+                    "on-surface": "#2a3439",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "on-background": "#2a3439",
+                    "surface-container-high": "#e1e9ee",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "surface-tint": "#565e74",
+                    "tertiary": "#526073",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#717c82",
+                    "on-secondary-fixed": "#314055",
+                    "primary-fixed": "#dae2fd",
+                    "on-tertiary": "#f7f9ff",
+                    "surface": "#f7f9fb",
+                    "surface-container-highest": "#d9e4ea",
+                    "tertiary-dim": "#465467",
+                    "primary-container": "#dae2fd",
+                    "tertiary-container": "#cfdef5",
+                    "on-error": "#fff7f6",
+                    "secondary": "#506076",
+                    "on-primary-fixed": "#373f54",
+                    "secondary-dim": "#44546a",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "on-secondary-container": "#435368",
+                    "surface-container-low": "#f0f4f7",
+                    "surface-container": "#e8eff3",
+                    "on-tertiary-container": "#414f62",
+                    "surface-variant": "#d9e4ea",
+                    "primary-dim": "#4a5268",
+                    "surface-bright": "#f7f9fb",
+                    "background": "#f7f9fb",
+                    "inverse-surface": "#0b0f10",
+                    "on-secondary": "#f7f9ff",
+                    "error-dim": "#4e0309",
+                    "on-primary-fixed-variant": "#535b71",
+                    "primary": "#565e74",
+                    "on-surface-variant": "#566166",
+                    "inverse-primary": "#dae2fd",
+                    "error": "#9f403d",
+                    "on-primary": "#f7f7ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r-0 bg-surface-container-low flex flex-col py-8 px-6 font-inter text-sm leading-relaxed tracking-tight font-normal transition-colors ease-in-out duration-200">
+<div class="mb-12">
+<h1 class="text-lg font-medium text-on-surface tracking-tighter">Club Hub</h1>
+<p class="text-xs text-primary/60">Management Platform</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary/70 hover:text-on-surface hover:bg-surface-container-lowest/50 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- Active State: Memberships -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface font-medium border-r-2 border-primary bg-surface-container-lowest/50" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Memberships</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary/70 hover:text-on-surface hover:bg-surface-container-lowest/50 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span>Financials</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary/70 hover:text-on-surface hover:bg-surface-container-lowest/50 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span>Calendar</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary/70 hover:text-on-surface hover:bg-surface-container-lowest/50 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto flex items-center gap-3 px-4 py-4 bg-surface-container-lowest/30 rounded-xl">
+<img alt="Student Profile Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Close-up portrait of a young college student with a friendly expression, soft natural window lighting, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcS90exEdDEA7yJCL8e1w_e8T5ENtHU0cZ8_gMBr0v_1TiYFz6FpsTpnONTpjzys_UKCEsqY1B6rcQ80oG8jh-yBpvscQspGZcWpPrvRtb5YLTJ456LdT_nHwnnVqlVC9zoM1OMGcM4KG3K5WVu4cUa8Qj55wOgr1qoR2vy1v4pXp0SIDFHJVC5iRUMG5qaCXHSS2XxYdAbCgE8MnK1VrcyUdrwzEmf7OGkAtbi4a80ZkrM-SNZB8jbzQmrBpsg7hH7yEQCIG1Csc"/>
+<div class="overflow-hidden">
+<p class="text-xs font-semibold truncate">Alex Rivera</p>
+<p class="text-[10px] text-primary/50 uppercase tracking-widest">Premium Member</p>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-64 h-16 bg-surface/80 backdrop-blur-md flex justify-between items-center px-12 z-10">
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-medium tracking-widest uppercase text-on-surface-variant">Portal / Memberships</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="material-symbols-outlined text-primary/60 absolute left-3 top-1/2 -translate-y-1/2 scale-75" data-icon="search">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-xs w-64 focus:ring-1 focus:ring-outline-variant/30 placeholder:text-primary/40" placeholder="Search clubs..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity text-primary/60">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="hover:opacity-70 transition-opacity text-primary/60">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-outline-variant/10">
+<img alt="User Account" class="w-full h-full object-cover" data-alt="Small profile thumbnail of a smiling young adult, clean minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxvGvRkhbO9C5fPiJ_JG3s0mY2iKS526At-AQGJEYHhiqQYrWHneCsCGbAWyPovMj_JmUCJ775V0DO2-db8NvXrs8WvitGPehgoR4QUTEhTtkPGwbc4TYRdkQBZnFnoebuEFD8c8VOaZSDAo3TSYxjjGryg6IE8StUozlghpVhrsptyqh2X7Wkjtv6qlzGsrVXjoLTFLK3ZkFNbhelR-pz2OQU2mVXPdqj0X4eNgAbLXleEY1kiNg185qTDOn3PjtaIzvIHQNVQkE"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-24 pb-12 px-12">
+<header class="mb-12">
+<p class="text-[10px] font-semibold tracking-[0.2em] text-primary uppercase mb-2">Active Associations</p>
+<h2 class="text-4xl font-light tracking-tighter text-on-surface leading-none">Club Memberships</h2>
+</header>
+<!-- Bento Grid Layout for Memberships -->
+<div class="editorial-grid">
+<!-- Featured Membership Card -->
+<div class="col-span-8 bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group transition-all duration-300">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container opacity-20 transform translate-x-12 -skew-x-12"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 bg-surface-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-primary/40" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div>
+<span class="inline-block px-2 py-0.5 bg-primary/10 text-primary text-[10px] font-bold tracking-widest uppercase rounded mb-3">Active</span>
+<h3 class="text-2xl font-medium text-on-surface">Aerospace Engineering Society</h3>
+<p class="text-sm text-on-surface-variant mt-1 leading-relaxed max-w-md">Dedicated to the study and promotion of aerospace technology and interstellar exploration.</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase tracking-widest text-primary/50 mb-1">Renewal Date</p>
+<p class="text-lg font-medium">Sept 12, 2024</p>
+</div>
+</div>
+<div class="mt-12 flex items-end justify-between relative z-10">
+<div class="flex -space-x-2">
+<img alt="Member" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest object-cover" data-alt="Female student profile picture with warm sunset lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjfPYz1GdNO4bgBEFhOjZK5xXxyadNG2vcLGarNjV9J3GToUF9cp_9dGaz1YDv0clddmeF83G-Vd6zN3IfToE9cuVmQBGY_OfrwO44uXEoWLgRj5KVjeoif94xrhjT-a72FVduW3tE095-rGo0VAql3cTnjSBRJVjQJ3QnGQ74Ra5sTmI9eVJvC0fsXG93nU_wQT7spBvv5TK6bm9BQke4nniRsV3Jyv4CVa-6wm6IKVdo6XWMNK9mBhnekfR-ItvTMVrWRhsXvY8"/>
+<img alt="Member" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest object-cover" data-alt="Male student profile picture in professional attire, soft grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6QF2W4Kq2WIl7wEvQW1ZV2FxIPZXeu4NbJYBhQ96ZchOvzuPmRiKzy4vI0GYyO-SzskLBOYq_T5HuHXceHwzYDjEj0haC_1lUQHW0e_jJODGSi9qRuUBMoBfABguAn3hbbuogLqBtCtbtsTGWjPK6lbt4S0YCHPx9OqccXV0S8qnylZw-49XJ2o29eTbr22RXZLXo7ALGLK0gxKlzGeFz9h6mdIRTXXRvpSoZvlxmT6QOvOTIsA1a8T3KGofa-2fHS_uI7FLzMJE"/>
+<img alt="Member" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest object-cover" data-alt="Candid portrait of a young woman laughing, natural outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiHQeYPoP_P3oHJymdArjq6O-yePsP2abkT5ShYNNSZapUCpJx15BZQErjjthVj8HMW0HdoRH2mNVXtCoTe5BYAgVGmabrrOsxqUC2x_EXDAB_-tRvcV6NZ-LjmdaePJQ3w-crRDwN6K1xmh_8KuKSs5fLevxuv3oZf142oLKisDaYEfhcstXRiypZFYq04PRzrZTLS7sqnCQ-A8LOmk52tr2J_tHC06aug2_v-vHDPTJiXnkv8NpdY4nJmWer66ZE5Odq1ewa-ZY"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-lowest bg-surface-container flex items-center justify-center text-[10px] font-bold text-primary/60">+124</div>
+</div>
+<button class="flex items-center gap-2 px-6 py-2.5 bg-primary text-on-primary text-xs font-medium rounded hover:opacity-90 transition-opacity">
+                        View Details
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Stats Card (Bento Item) -->
+<div class="col-span-4 bg-surface-container-low p-8 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary/40 mb-4" data-icon="analytics">analytics</span>
+<h4 class="text-sm font-medium text-on-surface">Engagement Score</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Based on attendance and forum contributions.</p>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-end mb-2">
+<span class="text-4xl font-light tracking-tighter text-on-surface">92<span class="text-sm text-primary/50">%</span></span>
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest">+4.2%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[92%]"></div>
+</div>
+</div>
+</div>
+<!-- List Item: Expiring Soon -->
+<div class="col-span-6 bg-surface-container-lowest p-6 rounded-xl border-l-[0.5px] border-error/20 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-error-container/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-error" data-icon="emergency">emergency</span>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Digital Photography Guild</h4>
+<p class="text-xs text-on-surface-variant">Membership expires in 4 days</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<span class="px-2 py-0.5 bg-error-container/20 text-error text-[10px] font-bold tracking-widest uppercase rounded">Expiring Soon</span>
+</div>
+<button class="text-primary text-xs font-medium hover:underline underline-offset-4 decoration-primary/30">
+                        View Details
+                    </button>
+</div>
+</div>
+<!-- List Item: Active -->
+<div class="col-span-6 bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40" data-icon="palette">palette</span>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Modern Arts Collective</h4>
+<p class="text-xs text-on-surface-variant">Renewal: Nov 20, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<span class="px-2 py-0.5 bg-surface-container-high text-primary/70 text-[10px] font-bold tracking-widest uppercase rounded">Active</span>
+</div>
+<button class="text-primary text-xs font-medium hover:underline underline-offset-4 decoration-primary/30">
+                        View Details
+                    </button>
+</div>
+</div>
+<!-- List Item: Active -->
+<div class="col-span-6 bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40" data-icon="terminal">terminal</span>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Python Developers Network</h4>
+<p class="text-xs text-on-surface-variant">Renewal: Dec 05, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<span class="px-2 py-0.5 bg-surface-container-high text-primary/70 text-[10px] font-bold tracking-widest uppercase rounded">Active</span>
+</div>
+<button class="text-primary text-xs font-medium hover:underline underline-offset-4 decoration-primary/30">
+                        View Details
+                    </button>
+</div>
+</div>
+<!-- List Item: Active -->
+<div class="col-span-6 bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40" data-icon="chess">chess</span>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Grandmaster Chess Club</h4>
+<p class="text-xs text-on-surface-variant">Renewal: Jan 15, 2025</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<span class="px-2 py-0.5 bg-surface-container-high text-primary/70 text-[10px] font-bold tracking-widest uppercase rounded">Active</span>
+</div>
+<button class="text-primary text-xs font-medium hover:underline underline-offset-4 decoration-primary/30">
+                        View Details
+                    </button>
+</div>
+</div>
+</div>
+<!-- Secondary Section: Recent Activity -->
+<section class="mt-16">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-light tracking-tight">Recent Activity</h3>
+<span class="h-[1px] flex-1 mx-8 bg-surface-container-high"></span>
+<button class="text-[10px] font-bold uppercase tracking-widest text-primary/50 hover:text-primary transition-colors">See Archive</button>
+</div>
+<div class="space-y-4">
+<div class="flex items-start gap-6 group">
+<div class="text-[10px] uppercase tracking-widest text-primary/30 pt-1 w-20">2 Hours Ago</div>
+<div class="w-2 h-2 rounded-full bg-primary mt-2 group-hover:scale-125 transition-transform"></div>
+<div>
+<p class="text-sm text-on-surface leading-none">Aerospace Society: <span class="text-on-surface-variant">New study module released "Propulsion Theory"</span></p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="text-[10px] uppercase tracking-widest text-primary/30 pt-1 w-20">Yesterday</div>
+<div class="w-2 h-2 rounded-full bg-surface-container-high mt-2"></div>
+<div>
+<p class="text-sm text-on-surface leading-none">Arts Collective: <span class="text-on-surface-variant">Membership fee auto-renewal successful</span></p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="text-[10px] uppercase tracking-widest text-primary/30 pt-1 w-20">July 20</div>
+<div class="w-2 h-2 rounded-full bg-surface-container-high mt-2"></div>
+<div>
+<p class="text-sm text-on-surface leading-none">Photography Guild: <span class="text-on-surface-variant">Uploaded 4 new portfolio items to the gallery</span></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

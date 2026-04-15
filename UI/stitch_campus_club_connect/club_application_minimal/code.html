@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#fe8983",
+                        "on-error-container": "#752121",
+                        "secondary-fixed-dim": "#c5d6f0",
+                        "outline": "#717c82",
+                        "on-tertiary-container": "#414f62",
+                        "inverse-primary": "#dae2fd",
+                        "on-tertiary-fixed": "#2e3d4e",
+                        "secondary-dim": "#44546a",
+                        "on-primary-fixed": "#373f54",
+                        "surface-dim": "#cfdce3",
+                        "on-surface-variant": "#566166",
+                        "surface": "#f7f9fb",
+                        "on-primary-fixed-variant": "#535b71",
+                        "surface-bright": "#f7f9fb",
+                        "surface-variant": "#d9e4ea",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#cfdef5",
+                        "on-secondary": "#f7f9ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "primary-dim": "#4a5268",
+                        "on-surface": "#2a3439",
+                        "primary-container": "#dae2fd",
+                        "on-tertiary": "#f7f9ff",
+                        "secondary": "#506076",
+                        "primary": "#565e74",
+                        "on-secondary-fixed": "#314055",
+                        "background": "#f7f9fb",
+                        "surface-container-highest": "#d9e4ea",
+                        "on-primary": "#f7f7ff",
+                        "inverse-surface": "#0b0f10",
+                        "error-dim": "#4e0309",
+                        "error": "#9f403d",
+                        "tertiary-dim": "#465467",
+                        "primary-fixed": "#dae2fd",
+                        "tertiary-container": "#cfdef5",
+                        "surface-container-low": "#f0f4f7",
+                        "outline-variant": "#a9b4b9",
+                        "tertiary-fixed-dim": "#c1d0e6",
+                        "surface-tint": "#565e74",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-secondary-fixed-variant": "#4d5d73",
+                        "on-error": "#fff7f6",
+                        "on-tertiary-fixed-variant": "#4a596c",
+                        "tertiary": "#526073",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "on-primary-container": "#4a5167",
+                        "on-background": "#2a3439",
+                        "secondary-container": "#d3e4fe",
+                        "surface-container": "#e8eff3",
+                        "surface-container-high": "#e1e9ee",
+                        "on-secondary-container": "#435368"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .thin-border { border: 0.5px solid #a9b4b933; }
+        .tonal-shading { background: linear-gradient(180deg, #f7f9fb 0%, #f0f4f7 100%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-8 h-16 w-full bg-[#f7f9fb] dark:bg-slate-900 border-b border-transparent font-inter antialiased tracking-tight">
+<div class="flex items-center gap-8">
+<span class="text-lg font-medium text-[#2a3439] dark:text-slate-100">CampusCore</span>
+<nav class="hidden md:flex gap-6 items-center h-full">
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors duration-200" href="#">Dashboard</a>
+<a class="text-[#2a3439] dark:text-white font-medium border-b-2 border-[#565e74] h-full flex items-center" href="#">Clubs</a>
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors duration-200" href="#">Events</a>
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors duration-200" href="#">Directory</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#f0f4f7] dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#565e74]" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-[#f0f4f7] dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#565e74]" data-icon="settings">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ml-2 bg-surface-container">
+<img alt="User profile" data-alt="minimalist professional portrait of a woman in a clean studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuLN_O8zgBiMYQZsoo-35-FQV-zZW_Orkc0BYOEDQ1bp7Nuxb-opifsW6J2DYkFOBP0MUd2zcTUfLLSY1xyafM1QhZr53ht0mwtUJ8Gm9OltcEP2pb8fwJ2JAT3SEk7rbhzUYnU4Fuy2sYVqANx7xjyaWdLRinA2ckdpTrCgouZ6Vrf0fAe3oEHd2eyzqlLlBgs2cpbDaG6k1Rzw024WDG9QlFiJo8LxlQdv7snvKWiiXo6AdsJCLKgYjnQDqtw_yCRpvOs1mRf3I"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<!-- Application Header -->
+<div class="mb-12 flex flex-col gap-2">
+<div class="flex items-center gap-4 mb-4">
+<button class="group flex items-center gap-2 text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+<span class="text-xs uppercase tracking-widest font-medium">Back to Clubs</span>
+</button>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<h1 class="text-3xl font-medium tracking-tight text-on-surface mb-2">Application: Photography Club</h1>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-base" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-sm font-light">Fall Recruitment Cycle • Applications close in 4 days</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Form Section -->
+<div class="lg:col-span-8">
+<form class="space-y-12">
+<!-- Section: Essay -->
+<section class="space-y-8">
+<div class="space-y-6">
+<label class="block">
+<span class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-3">Personal Statement</span>
+<textarea class="w-full bg-surface-container-lowest thin-border rounded-lg px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary focus:border-primary transition-all placeholder:text-outline/40" placeholder="Tell us about your journey into photography..." rows="5"></textarea>
+<span class="text-[10px] text-outline mt-2 block text-right italic">Suggested: 200-500 words</span>
+</label>
+<label class="block">
+<span class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-3">Relevant Experience</span>
+<textarea class="w-full bg-surface-container-lowest thin-border rounded-lg px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary focus:border-primary transition-all placeholder:text-outline/40" placeholder="Previous clubs, freelance work, or workshops..." rows="4"></textarea>
+</label>
+<label class="block">
+<span class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-3">Why do you want to join?</span>
+<textarea class="w-full bg-surface-container-lowest thin-border rounded-lg px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary focus:border-primary transition-all placeholder:text-outline/40" placeholder="What attracts you to our community specifically?" rows="4"></textarea>
+</label>
+</div>
+</section>
+<!-- Section: Upload -->
+<section class="space-y-4">
+<span class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Portfolio / Resume</span>
+<div class="relative group">
+<input class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" type="file"/>
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xl p-12 flex flex-col items-center justify-center bg-surface-container-low group-hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-outline mb-4" data-icon="upload_file">upload_file</span>
+<p class="text-sm text-on-surface mb-1">Click to upload or drag and drop</p>
+<p class="text-xs text-on-surface-variant">PDF, PNG, or JPG (max. 10MB)</p>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-8 border-t border-surface-container-high">
+<button class="text-on-surface-variant hover:text-on-surface px-6 py-2 transition-colors font-medium text-sm flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="save">save</span>
+                            Save Draft
+                        </button>
+<button class="bg-primary text-on-primary px-10 py-3 rounded-lg font-medium text-sm hover:opacity-90 transition-opacity shadow-sm" type="submit">
+                            Submit Application
+                        </button>
+</div>
+</form>
+</div>
+<!-- Sidebar Info -->
+<aside class="lg:col-span-4 space-y-8">
+<!-- Club Summary Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm thin-border sticky top-8">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-16 h-16 rounded-xl bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div>
+<h3 class="font-semibold text-on-surface">Photography Club</h3>
+<p class="text-xs text-on-surface-variant">Arts &amp; Media Department</p>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<span class="block text-[10px] uppercase tracking-widest text-outline font-bold mb-2">Membership Details</span>
+<div class="space-y-3">
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="payments">payments</span>
+                                        Annual Fee
+                                    </span>
+<span class="font-medium text-on-surface">$25.00</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="schedule">schedule</span>
+                                        Meeting Time
+                                    </span>
+<span class="font-medium text-on-surface text-right">Thursdays, 6:00 PM</span>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container">
+<span class="block text-[10px] uppercase tracking-widest text-outline font-bold mb-4">Core Values</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant text-[11px] rounded-full">Creative Integrity</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant text-[11px] rounded-full">Community First</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant text-[11px] rounded-full">Visual Storytelling</span>
+</div>
+</div>
+<div class="p-4 bg-surface-container-low rounded-lg mt-8">
+<p class="text-xs leading-relaxed text-on-surface-variant">
+                                "Our mission is to capture the essence of campus life through a diverse range of visual lenses, fostering a community of artists and storytellers."
+                            </p>
+</div>
+</div>
+</div>
+<!-- Guidance Note -->
+<div class="px-4">
+<div class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="lightbulb_circle">lightbulb_circle</span>
+<div>
+<h4 class="text-xs font-semibold text-on-surface mb-1">Application Tip</h4>
+<p class="text-[11px] leading-relaxed text-on-surface-variant">Mention specific projects from our Instagram feed to show you've done your research. We value passion over equipment!</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- SideNavBar (Hidden on Mobile) -->
+<aside class="hidden lg:flex flex-col p-4 gap-2 h-screen w-64 fixed left-0 top-0 bg-[#f0f4f7] dark:bg-slate-950 font-inter text-sm leading-relaxed z-50 transform -translate-x-full">
+<div class="flex items-center gap-3 mb-8 px-2">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-sm" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div>
+<h2 class="text-md font-bold text-[#2a3439]">Photography Club</h2>
+<p class="text-[10px] text-[#565e74]">Arts &amp; Media</p>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] hover:bg-[#e8eff3] rounded-md transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span> Overview
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] hover:bg-[#e8eff3] rounded-md transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span> Members
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] hover:bg-[#e8eff3] rounded-md transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span> Finances
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#2a3439] bg-[#ffffff] rounded-md shadow-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span> Applications
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] hover:bg-[#e8eff3] rounded-md transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span> Settings
+            </a>
+</div>
+<div class="mt-auto pt-4 border-t border-surface-container">
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] hover:bg-[#e8eff3] rounded-md transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span> Help Center
+            </a>
+</div>
+</aside>
+</body></html>

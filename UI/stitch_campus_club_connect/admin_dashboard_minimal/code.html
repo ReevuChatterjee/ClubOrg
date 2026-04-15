@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ClubHub Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d9e4ea",
+                    "secondary-fixed": "#d3e4fe",
+                    "primary-dim": "#4a5268",
+                    "on-tertiary-container": "#414f62",
+                    "on-background": "#2a3439",
+                    "primary-fixed": "#dae2fd",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "background": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "surface-container": "#e8eff3",
+                    "tertiary-fixed": "#cfdef5",
+                    "secondary": "#506076",
+                    "on-error-container": "#752121",
+                    "on-secondary": "#f7f9ff",
+                    "tertiary-dim": "#465467",
+                    "on-primary-fixed-variant": "#535b71",
+                    "on-primary-container": "#4a5167",
+                    "surface-container-low": "#f0f4f7",
+                    "tertiary-container": "#cfdef5",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "on-primary-fixed": "#373f54",
+                    "surface-dim": "#cfdce3",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "on-secondary-container": "#435368",
+                    "outline": "#717c82",
+                    "secondary-dim": "#44546a",
+                    "secondary-container": "#d3e4fe",
+                    "error": "#9f403d",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "error-dim": "#4e0309",
+                    "inverse-primary": "#dae2fd",
+                    "on-tertiary": "#f7f9ff",
+                    "tertiary": "#526073",
+                    "on-secondary-fixed": "#314055",
+                    "surface-bright": "#f7f9fb",
+                    "primary": "#565e74",
+                    "error-container": "#fe8983",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "on-primary": "#f7f7ff",
+                    "inverse-surface": "#0b0f10",
+                    "primary-container": "#dae2fd",
+                    "outline-variant": "#a9b4b9",
+                    "surface-container-high": "#e1e9ee",
+                    "on-error": "#fff7f6",
+                    "surface-tint": "#565e74",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f7f9fb",
+                    "on-surface-variant": "#566166",
+                    "on-surface": "#2a3439",
+                    "inverse-on-surface": "#9a9d9f",
+                    "surface-variant": "#d9e4ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .text-label-sm { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+        .text-body-md { font-size: 0.875rem; line-height: 1.6; }
+        .text-display-md { font-size: 1.5rem; letter-spacing: -0.04em; font-weight: 700; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- SideNavBar Anchor -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-surface-container-low font-body text-[0.875rem] leading-1.6 flex flex-col gap-2 p-6 z-40">
+<div class="mb-10 flex flex-col gap-1">
+<span class="text-lg font-bold text-on-background tracking-tighter">Chess Club</span>
+<span class="text-label-sm text-on-surface-variant opacity-70">Admin Portal</span>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="bg-surface-container-lowest text-on-background rounded-md shadow-sm font-medium p-3 flex items-center gap-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="text-primary p-3 opacity-70 hover:bg-surface-container transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Memberships</span>
+</a>
+<a class="text-primary p-3 opacity-70 hover:bg-surface-container transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span>Financials</span>
+</a>
+<a class="text-primary p-3 opacity-70 hover:bg-surface-container transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span>Calendar</span>
+</a>
+<a class="text-primary p-3 opacity-70 hover:bg-surface-container transition-all flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-8 px-3">
+<button class="w-full bg-primary text-on-primary py-2.5 rounded-lg text-sm font-medium flex items-center justify-center gap-2 transition-all active:scale-95">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                Create Event
+            </button>
+</div>
+<div class="mt-auto pt-6 flex flex-col gap-1 border-t border-outline-variant/10">
+<a class="text-primary p-3 opacity-70 hover:bg-surface-container transition-all flex items-center gap-3 text-xs" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="help">help</span>
+<span>Help Center</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen p-12">
+<!-- Context Breadcrumb Custom Component -->
+<div class="mb-12">
+<div class="text-label-sm text-on-surface-variant mb-2">Club Overview / System Status</div>
+<h1 class="text-display-md text-on-surface">Administrative Dashboard</h1>
+</div>
+<div class="grid grid-cols-12 gap-8">
+<!-- Recent Applications Management (Bento Style) -->
+<section class="col-span-12 lg:col-span-8 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0px_4px_20px_rgba(42,52,57,0.02)]">
+<div class="flex justify-between items-center mb-10">
+<div>
+<h2 class="text-lg font-bold text-on-background leading-tight">Recent Applications</h2>
+<p class="text-body-md text-on-surface-variant opacity-80 mt-1">Review and approve new membership requests.</p>
+</div>
+<span class="text-label-sm px-3 py-1 bg-surface-container rounded-full text-on-surface-variant">12 Pending</span>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Application Item -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-lg group transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional man with glasses in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDutXGX5WWzMWtBYPspGiuv5NEz16FlGfJqYh3l1ZbsANKuDYjMKAZcWRVABp0InQcKyP5q6PKDioFuXdOi-2wIeYzlZGyfY-Up0AVj8F4_peg_jkymPcbc_Dgvo7d5OTxouCceC2eWfEI3Y1aDpkvbmSA30KzI0eg4ldJagllv_Y0w_v0jIbcPqoq6hgyMzoFdCjZSPp2yCA7lJ0d5r4msRq2GLPjbVkWxP83XfoTBaz9qyvgKqE1TzIvEvGWPnOiAxQ7mfNk6QY4"/>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Arthur Vance</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Applied for Grandmaster Tier</p>
+</div>
+</div>
+<div class="flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="px-4 py-1.5 text-xs font-medium text-error hover:bg-error/5 rounded">Decline</button>
+<button class="px-4 py-1.5 text-xs font-medium bg-primary text-on-primary rounded shadow-sm">Review</button>
+</div>
+</div>
+<!-- Application Item -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-lg group transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="professional headshot of a smiling woman with long brown hair against a neutral gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUKmRwQNijoHLv0TBag9yNWWSMFRnBGX5wnLF14T5KFQfJBtMGOWvY6uYJuW1xMWGbG9g-HK42MfgRrDHJSw7mEu6kLOqLk6c4Ax6JsLtkbQFm9c1dI10kyA97gTM9AgrinjGQYzQuE8Aecku2qU9H7H0Ee0pRSJyYjv6Y8FNXqDwFGbuaYn2_KkvmupfQFfE8d4OXIO9huwAUitMAeuGwRY-XKS6AFdA9yf_-T5_jyIlCAkZFeX0sOvXG46NhrPmL6PHMoAjVkG8"/>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Elena Rodriguez</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Applied for Student Membership</p>
+</div>
+</div>
+<div class="flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="px-4 py-1.5 text-xs font-medium text-error hover:bg-error/5 rounded">Decline</button>
+<button class="px-4 py-1.5 text-xs font-medium bg-primary text-on-primary rounded shadow-sm">Review</button>
+</div>
+</div>
+<!-- Application Item -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-lg group transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="studio portrait of a man with short hair wearing a navy blue professional shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDHlBXqP1QnJaoGup4lZfySR-1INegc5DjGgU20IlHTLhN4Nn0VQM0inK1G7aQ2XcIvT7d8mskvCFJijR8Zoe8e7P_YW8lqbl05Nj8iZM_E4M9-HrOxMgUh_kiMfSx3XCz4ysRhssO2-QrD0cgSRDryE3ThvIPsR4nZBRRpEu_cCb44Z7CuIrmf7qmLvMW_YbUO8V3xBUzD_hJS9b1wJ_ufNzfS-7HXTsmsA4nrGLhZWOntq24HF1kiTNd7r25cCi2fyw99qkn-uU"/>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-on-surface">Marcus Thorne</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Applied for Standard Tier</p>
+</div>
+</div>
+<div class="flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="px-4 py-1.5 text-xs font-medium text-error hover:bg-error/5 rounded">Decline</button>
+<button class="px-4 py-1.5 text-xs font-medium bg-primary text-on-primary rounded shadow-sm">Review</button>
+</div>
+</div>
+</div>
+<button class="mt-8 text-xs font-medium text-primary hover:underline underline-offset-4 flex items-center gap-2">
+                        View all pending applications 
+                        <span class="material-symbols-outlined text-[1rem]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Active Members Visualization Section -->
+<div class="bg-surface-container rounded-xl p-8 overflow-hidden relative min-h-[300px] flex items-end">
+<div class="relative z-10 w-full max-w-sm">
+<h3 class="text-display-md text-on-surface mb-2">Member Growth</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Tracking engagement across all departments for the current fiscal quarter.</p>
+<div class="flex gap-4">
+<div class="flex flex-col">
+<span class="text-label-sm opacity-60">Active Now</span>
+<span class="text-xl font-bold">1,248</span>
+</div>
+<div class="w-[1px] bg-outline-variant/30 self-stretch"></div>
+<div class="flex flex-col">
+<span class="text-label-sm opacity-60">Retention</span>
+<span class="text-xl font-bold text-primary">94.2%</span>
+</div>
+</div>
+</div>
+<!-- Decorative background image with low opacity for texture -->
+<div class="absolute top-0 right-0 w-2/3 h-full mix-blend-multiply opacity-20 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="abstract architectural minimalist building lines and shapes in soft monochrome light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdoEOOKdSXtEmkOZDtWP7YN7uhUdtg2ed7vS_4iyYtgnm4NlWriUdB6f84TmKuX7ZACdJz6DsT4stZneiV6Ixrkd2V_BhFUOm4KWlhtzLelS7g5qd9TlkKsy9J-DdfIscS_lkkK4MI1FIg2Sf47wDzap642VD_DXRGS1uselMOM9taSmpNqcJLulGdpp6zPoppQIPO8cUSRiSePCq5GrMzjBVlYkrYbEaEYtqfkCOz_UaBz0UncUxr5b9f8WXqxgan_LGtvJpDZLA"/>
+</div>
+</div>
+</section>
+<!-- Sidebar Widgets Column -->
+<aside class="col-span-12 lg:col-span-4 flex flex-col gap-8">
+<!-- Create New Event Widget -->
+<div class="bg-surface-container-highest rounded-xl p-8 border border-outline-variant/10">
+<div class="text-label-sm text-primary mb-2">Internal Tool</div>
+<h3 class="text-lg font-bold text-on-background mb-6">Create New Event</h3>
+<form class="space-y-4">
+<div>
+<label class="text-label-sm text-on-surface-variant block mb-2">Event Title</label>
+<input class="w-full bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg text-sm p-3" placeholder="e.g. Summer Championship" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="text-label-sm text-on-surface-variant block mb-2">Date</label>
+<input class="w-full bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg text-sm p-3" type="date"/>
+</div>
+<div>
+<label class="text-label-sm text-on-surface-variant block mb-2">Capacity</label>
+<input class="w-full bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg text-sm p-3" placeholder="50" type="number"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg text-sm font-semibold tracking-tight shadow-sm hover:opacity-90 transition-opacity mt-4" type="button">
+                            Publish Event
+                        </button>
+</form>
+</div>
+<!-- Active Members List Widget -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0px_4px_20px_rgba(42,52,57,0.02)]">
+<h3 class="text-lg font-bold text-on-background mb-6">Featured Members</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border-2 border-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a woman with short hair and serious expression in high contrast black and white style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7L8LXpwMNqJwv8_xKWXyNoIWTpzErYCC1Pr_ysZP8rEdEJwN_M6UUhj9-HuX8-re2zdhl0NPHdlFG_iA7ZrcN0eDPb31TfO8z_ve736FjX_btUxU7JxJcWUlWNISZcwf4Vi1dogR2ge7I84wvSNymFRnwjDSu5lyGKp-2P_DZTezQP7mdwPa9hX7WbbPuLWqq6cDvlTLyqPpOE8ISbaNzptsIkiFFrsVVGEVoqs-fyLp3mxmvn9B7dkGlK4dlzrHBG1LgWVX2aKM"/>
+</div>
+<div class="flex-1">
+<p class="text-xs font-semibold text-on-surface leading-none">Sarah Jenkins</p>
+<p class="text-[0.65rem] text-on-surface-variant mt-1">Lead Instructor</p>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border-2 border-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="man with beard looking directly at camera with neutral expression against blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiEO2p1b7OOrwWJoH-x_HBRRCpKKdJtQKpRtWGFvatFKawYppU_YIKN_uECIyV1zl1u-cwLVys3Ef1wyMOPUBs1VC8pmbBdNkyONxaMDsheTrzRWzkjpSspO4yOx808omxu1uWemYEV8W-7e5JEncGsLcOSmtBVMdA0OROMW6ya6UlvQ7ImxcMNehAeaS6RX5hs67Q4fkMtk6Cycr-B5AIOa4KmEzD9UKDao4Jia1VahWAcP5duN-RxxO_ymKWjSZXbLQlEwRslVk"/>
+</div>
+<div class="flex-1">
+<p class="text-xs font-semibold text-on-surface leading-none">Tomás Miller</p>
+<p class="text-[0.65rem] text-on-surface-variant mt-1">Treasurer</p>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border-2 border-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="young woman with clear complexion looking upwards in soft natural outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmA3_l7NMKPu_ItFJdJsMtr3BMPI1OBH1sBTaVoe6bn27OgtV2EW7V636gBoc-9mY3wno3sqesYg0rM_iWF8sDwyDtx6T9t5xXhL_skVGDp990JuWQpfH62ABQs7Q4ZsYofYtR-D4L3ClL7odo_HnmkZ6XldNPgMu1e4x2UUVfrQmmrbhiuD3XRuZdwI8Wlp48KMCzFwfeHCTuj9JroDVDQ5Ra9K-wFxTW4hns7WCATRN7nfq_-5Vdg0BVqBma5WsUHsxww331h8w"/>
+</div>
+<div class="flex-1">
+<p class="text-xs font-semibold text-on-surface leading-none">Anna Kim</p>
+<p class="text-[0.65rem] text-on-surface-variant mt-1">Event Coordinator</p>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+</div>
+</div>
+<button class="w-full mt-8 py-2 border border-outline-variant/20 rounded text-label-sm text-on-surface-variant hover:bg-surface-container transition-colors">
+                        View Directory
+                    </button>
+</div>
+</aside>
+</div>
+<!-- Footer Anchor -->
+<footer class="w-full py-16 mt-20 border-t border-outline-variant/10 font-body text-xs uppercase tracking-widest text-primary">
+<div class="max-w-7xl flex flex-col md:flex-row justify-between items-center gap-8 px-4">
+<div class="text-slate-400">© 2024 Silent Architect Club Management. All rights reserved.</div>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-opacity duration-200" href="#">Terms</a>
+<a class="hover:text-primary transition-opacity duration-200" href="#">Privacy</a>
+<a class="hover:text-primary transition-opacity duration-200" href="#">Accessibility</a>
+<a class="hover:text-primary transition-opacity duration-200" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

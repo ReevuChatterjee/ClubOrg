@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d9e4ea",
+                    "secondary-fixed": "#d3e4fe",
+                    "primary-dim": "#4a5268",
+                    "on-tertiary-container": "#414f62",
+                    "on-background": "#2a3439",
+                    "primary-fixed": "#dae2fd",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "background": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "surface-container": "#e8eff3",
+                    "tertiary-fixed": "#cfdef5",
+                    "secondary": "#506076",
+                    "on-error-container": "#752121",
+                    "on-secondary": "#f7f9ff",
+                    "tertiary-dim": "#465467",
+                    "on-primary-fixed-variant": "#535b71",
+                    "on-primary-container": "#4a5167",
+                    "surface-container-low": "#f0f4f7",
+                    "tertiary-container": "#cfdef5",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "on-primary-fixed": "#373f54",
+                    "surface-dim": "#cfdce3",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "on-secondary-container": "#435368",
+                    "outline": "#717c82",
+                    "secondary-dim": "#44546a",
+                    "secondary-container": "#d3e4fe",
+                    "error": "#9f403d",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "error-dim": "#4e0309",
+                    "inverse-primary": "#dae2fd",
+                    "on-tertiary": "#f7f9ff",
+                    "tertiary": "#526073",
+                    "on-secondary-fixed": "#314055",
+                    "surface-bright": "#f7f9fb",
+                    "primary": "#565e74",
+                    "error-container": "#fe8983",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "on-primary": "#f7f7ff",
+                    "inverse-surface": "#0b0f10",
+                    "primary-container": "#dae2fd",
+                    "outline-variant": "#a9b4b9",
+                    "surface-container-high": "#e1e9ee",
+                    "on-error": "#fff7f6",
+                    "surface-tint": "#565e74",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f7f9fb",
+                    "on-surface-variant": "#566166",
+                    "on-surface": "#2a3439",
+                    "inverse-on-surface": "#9a9d9f",
+                    "surface-variant": "#d9e4ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .letter-spacing-tight { letter-spacing: -0.04em; }
+        .letter-spacing-wide { letter-spacing: 0.05em; }
+    </style>
+</head>
+<body class="text-on-surface selection:bg-primary-fixed">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-[#f7f9fb] border-b border-[#a9b4b9]/20">
+<div class="flex justify-between items-center px-12 py-5 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-xl font-medium tracking-tighter text-[#2a3439]">ClubHub</span>
+<div class="hidden md:flex gap-8">
+<a class="text-[#2a3439] font-semibold border-b border-[#565e74] pb-1 font-inter text-sm tracking-tight leading-relaxed transition-colors duration-200" href="#">Explore</a>
+<a class="text-[#565e74]/80 font-inter text-sm tracking-tight leading-relaxed hover:text-[#2a3439] transition-colors duration-200" href="#">Clubs</a>
+<a class="text-[#565e74]/80 font-inter text-sm tracking-tight leading-relaxed hover:text-[#2a3439] transition-colors duration-200" href="#">Events</a>
+<a class="text-[#565e74]/80 font-inter text-sm tracking-tight leading-relaxed hover:text-[#2a3439] transition-colors duration-200" href="#">Resources</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium text-primary hover:text-on-surface transition-all" href="#">Sign In</a>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-md text-sm font-medium scale-98 active:opacity-80 transition-all">Dashboard</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative pt-24 pb-32 px-12 max-w-screen-2xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7">
+<span class="inline-block text-[0.75rem] uppercase tracking-widest text-primary font-semibold mb-6">Discovery Portal</span>
+<h1 class="text-6xl md:text-7xl font-bold text-on-surface letter-spacing-tight leading-[1.1] mb-8">
+                        Find Your <br/> Perfect Club
+                    </h1>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-xl mb-12">
+                        The definitive architecture for campus community. Join organizations that resonate with your ambition, from tech collectives to creative guilds.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<div class="relative flex-grow max-w-md">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 rounded-md focus:ring-primary outline-none transition-all" placeholder="Search by interest or name..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-md font-medium hover:bg-primary-dim transition-all">Get Started</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative hidden lg:block">
+<div class="aspect-square bg-surface-container rounded-full overflow-hidden">
+<img alt="Student activity" class="w-full h-full object-cover grayscale opacity-80" data-alt="overhead shot of college students collaborating around a large wooden table in a brightly lit modern library architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYn3eKIRukTcqwk1gGaLvDrfoAhY1VSj_1N0QbKFLwWQenPUa3Zv8t23mUopnUVdoJiB6eI7U0X4rg6FqFvc7pu2GcMpo0JuXR5YywKGkSDwQviW8gAHYJQKrbB7PtDdwh7svvYoFkWMG6Rj50KzcDJvIJSDBBysgZpcYbHupbs5L2EnBPvNBVGxrmjZlE7ImAu40h0ypO50lD6HajvA-3bteaK6tsAJW8vFCbUjo00MlGUaNhe3wTVRAMsi46gfYXCXqx71SKG6o"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 shadow-sm rounded-lg border border-outline-variant/10 max-w-xs">
+<p class="text-sm font-medium mb-2">Active Clubs</p>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-slate-300"></div>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-slate-400"></div>
+<div class="flex items-center justify-center w-8 h-8 rounded-full border-2 border-surface bg-surface-container-highest text-[10px] font-bold">+42</div>
+</div>
+<p class="text-[10px] text-on-surface-variant mt-3 uppercase tracking-wider">Across 12 Categories</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories (Horizontal Scroll Aesthetic) -->
+<section class="py-20 bg-surface-container-low">
+<div class="px-12 max-w-screen-2xl mx-auto">
+<div class="flex items-baseline justify-between mb-12">
+<h2 class="text-2xl font-bold text-on-surface letter-spacing-tight">Explore Categories</h2>
+<a class="text-sm font-medium text-primary hover:underline underline-offset-4" href="#">View All</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">terminal</span>
+<span class="text-sm font-semibold tracking-tight">Technology</span>
+</div>
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">palette</span>
+<span class="text-sm font-semibold tracking-tight">Creative Arts</span>
+</div>
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">account_balance</span>
+<span class="text-sm font-semibold tracking-tight">Professional</span>
+</div>
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">fitness_center</span>
+<span class="text-sm font-semibold tracking-tight">Sports</span>
+</div>
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">volunteer_activism</span>
+<span class="text-sm font-semibold tracking-tight">Service</span>
+</div>
+<div class="group cursor-pointer bg-surface-container-lowest p-6 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-3xl mb-4 block group-hover:scale-110 transition-transform">language</span>
+<span class="text-sm font-semibold tracking-tight">Cultural</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Clubs Bento Grid -->
+<section class="py-32 px-12 max-w-screen-2xl mx-auto">
+<div class="mb-16">
+<span class="text-[0.75rem] uppercase tracking-widest text-outline-variant font-bold">Curated Selection</span>
+<h2 class="text-4xl font-bold text-on-surface letter-spacing-tight mt-2">Featured Organizations</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto lg:h-[800px]">
+<!-- Club 1 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-md bg-surface-container">
+<img alt="Club event" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="dramatic wide shot of a group of musicians practicing in an industrial warehouse loft with large windows and soft afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAogg4Jc6VSOQp3uz-u7LVQR73DupZHZ2Lo5npWCds7vHNzRMalz1pXXJLL5jiRLfgjYPulI24Siyo94RPo0oFf11xnYnpk7MG419JXN4T8adCEgQWBJro66taEkNIOAUAcUATV3zt01C3OS7NNJFIkNEsUtT1vrlA9U4UMh4id4eNl5KtrkNSt-WQd7Ih9_CH8NA-D7uAYpNpaSLkzGzsY9c_NdZBrtGVxyGn_iMNJQB3B6R4KfWWMkyzngWrrbvlPJ8MFdV2x2tk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 text-on-primary">
+<span class="bg-on-surface-variant/40 backdrop-blur-md px-3 py-1 rounded text-[10px] uppercase tracking-widest font-bold mb-4 inline-block">Premier Selection</span>
+<h3 class="text-3xl font-bold mb-2">The Jazz Collective</h3>
+<p class="text-on-primary/80 max-w-md">Exploring the frontiers of acoustic and electronic sound through weekly ensemble sessions.</p>
+</div>
+</div>
+<!-- Club 2 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-md bg-surface-container-low p-8 flex flex-col justify-between border border-outline-variant/10">
+<div>
+<div class="w-12 h-12 bg-primary flex items-center justify-center rounded mb-6">
+<span class="material-symbols-outlined text-on-primary">code</span>
+</div>
+<h3 class="text-xl font-bold mb-4">ACM Student Chapter</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Join the global computing community. Competitive programming, hackathons, and networking.</p>
+<div class="flex gap-2">
+<span class="text-[10px] bg-surface-container-high px-2 py-1 rounded uppercase tracking-wider text-on-surface-variant font-semibold">Technical</span>
+<span class="text-[10px] bg-surface-container-high px-2 py-1 rounded uppercase tracking-wider text-on-surface-variant font-semibold">Career</span>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<button class="w-full text-left font-bold text-sm uppercase tracking-widest flex items-center justify-between group">
+                            Explore Chapter
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Club 3 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-md bg-surface-container-low p-8 flex flex-col justify-between border border-outline-variant/10">
+<div>
+<div class="w-12 h-12 bg-on-surface flex items-center justify-center rounded mb-6">
+<span class="material-symbols-outlined text-on-primary">chess</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Strategic Minds</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Advanced chess theory and tournament play for the university's top analytical thinkers.</p>
+<div class="flex gap-2">
+<span class="text-[10px] bg-surface-container-high px-2 py-1 rounded uppercase tracking-wider text-on-surface-variant font-semibold">Analytical</span>
+<span class="text-[10px] bg-surface-container-high px-2 py-1 rounded uppercase tracking-wider text-on-surface-variant font-semibold">Competitive</span>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<button class="w-full text-left font-bold text-sm uppercase tracking-widest flex items-center justify-between group">
+                            Join Club
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Club 4 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-md bg-surface-container-high">
+<img alt="Seminar room" class="absolute inset-0 w-full h-full object-cover grayscale opacity-40 mix-blend-multiply" data-alt="wide perspective of a clean modern lecture hall with rows of desks and a central podium in a minimalist concrete building" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmDulQuuCZZ69f9Rd83R2ISlKXRw080fAzaH4dVOkae7Qm4UGaWvXycF-ZOyfr_kt96QefF_SJu5A_b3FiiXG3INa9nTeJvHeEF14ZuYeL95UX63ZZ9IpJcVo_8hVeyUq0pXholOd4y437W0bxW_kpCMPh9691yXhlOHmaZAgEmJ1A-quI72zZMRl1Rhcfeo1tT1vq1lxp7-VV0_Y2G_LLf6TeBNFp3BZc-28_EFoQdcxJYKx8BJNhhllL5_sZDm7rLLHt22bSG6c"/>
+<div class="relative p-12 h-full flex flex-col justify-end">
+<div class="max-w-md">
+<span class="text-[10px] uppercase tracking-widest font-bold text-primary mb-4 block">New Membership</span>
+<h3 class="text-3xl font-bold mb-4">Debate Society</h3>
+<p class="text-on-surface-variant leading-relaxed">Cultivating critical discourse and rhetorical excellence. Regional champions 2023.</p>
+<button class="mt-8 bg-on-surface text-on-primary px-6 py-3 rounded text-sm font-medium">Apply Today</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works (3-Step Section) -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="px-12 max-w-screen-2xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="text-5xl font-bold text-on-surface letter-spacing-tight mb-6">How it works</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg">A seamless transition from individual student to community member. Our three-stage process ensures alignment and discovery.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+<!-- Connector line -->
+<div class="hidden md:block absolute top-12 left-[10%] right-[10%] h-[1px] bg-outline-variant/30 -z-10"></div>
+<div class="text-center">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center mx-auto mb-8 relative border-4 border-surface-container-lowest">
+<span class="text-2xl font-bold">01</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Discover Interests</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed px-4">Browse our curated architecture of clubs. Filter by career goals, hobbies, or social causes.</p>
+</div>
+<div class="text-center">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center mx-auto mb-8 relative border-4 border-surface-container-lowest">
+<span class="text-2xl font-bold">02</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Connect &amp; Vibe</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed px-4">Attend an orientation or trial session. Meet the members and understand the club's creative vision.</p>
+</div>
+<div class="text-center">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center mx-auto mb-8 relative border-4 border-surface-container-lowest">
+<span class="text-2xl font-bold">03</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Commit &amp; Grow</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed px-4">Secure your membership through the platform. Access exclusive events and leadership opportunities.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-12 max-w-screen-2xl mx-auto">
+<div class="bg-on-surface rounded-xl p-16 md:p-24 relative overflow-hidden">
+<div class="relative z-10 text-center max-w-3xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-bold text-on-primary letter-spacing-tight mb-8">Ready to build your campus legacy?</h2>
+<p class="text-on-primary/70 text-lg mb-12">Whether you're starting a new organization or joining an established guild, ClubHub provides the infrastructure for excellence.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-md font-bold hover:bg-primary-dim transition-all">Launch Your Club</button>
+<button class="bg-transparent border border-on-primary/30 text-on-primary px-10 py-4 rounded-md font-bold hover:bg-on-primary/10 transition-all">Explore the Hub</button>
+</div>
+</div>
+<!-- Abstract graphic -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 border-[40px] border-on-primary/5 rounded-full"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-[#f7f9fb] border-t border-[#a9b4b9]/10">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-xl font-bold tracking-tighter text-on-surface">ClubHub</span>
+<p class="font-inter text-xs uppercase tracking-widest text-[#565e74]">© 2024 Silent Architect Club Management. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-[#565e74] underline underline-offset-4 transition-opacity duration-200" href="#">Terms</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-[#565e74] underline underline-offset-4 transition-opacity duration-200" href="#">Privacy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-[#565e74] underline underline-offset-4 transition-opacity duration-200" href="#">Accessibility</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-[#565e74] underline underline-offset-4 transition-opacity duration-200" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

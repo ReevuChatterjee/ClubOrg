@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#fe8983",
+                        "on-primary-container": "#4a5167",
+                        "inverse-on-surface": "#9a9d9f",
+                        "tertiary-fixed-dim": "#c1d0e6",
+                        "surface-dim": "#cfdce3",
+                        "tertiary-fixed": "#cfdef5",
+                        "on-error-container": "#752121",
+                        "secondary-fixed-dim": "#c5d6f0",
+                        "secondary-fixed": "#d3e4fe",
+                        "secondary-container": "#d3e4fe",
+                        "outline-variant": "#a9b4b9",
+                        "on-surface": "#2a3439",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "on-background": "#2a3439",
+                        "surface-container-high": "#e1e9ee",
+                        "on-tertiary-fixed": "#2e3d4e",
+                        "surface-tint": "#565e74",
+                        "tertiary": "#526073",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#717c82",
+                        "on-secondary-fixed": "#314055",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary": "#f7f9ff",
+                        "surface": "#f7f9fb",
+                        "surface-container-highest": "#d9e4ea",
+                        "tertiary-dim": "#465467",
+                        "primary-container": "#dae2fd",
+                        "tertiary-container": "#cfdef5",
+                        "on-error": "#fff7f6",
+                        "secondary": "#506076",
+                        "on-primary-fixed": "#373f54",
+                        "secondary-dim": "#44546a",
+                        "on-tertiary-fixed-variant": "#4a596c",
+                        "on-secondary-fixed-variant": "#4d5d73",
+                        "on-secondary-container": "#435368",
+                        "surface-container-low": "#f0f4f7",
+                        "surface-container": "#e8eff3",
+                        "on-tertiary-container": "#414f62",
+                        "surface-variant": "#d9e4ea",
+                        "primary-dim": "#4a5268",
+                        "surface-bright": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "inverse-surface": "#0b0f10",
+                        "on-secondary": "#f7f9ff",
+                        "error-dim": "#4e0309",
+                        "on-primary-fixed-variant": "#535b71",
+                        "primary": "#565e74",
+                        "on-surface-variant": "#566166",
+                        "inverse-primary": "#dae2fd",
+                        "error": "#9f403d",
+                        "on-primary": "#f7f7ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r-0 bg-[#f0f4f7] dark:bg-slate-900 flex flex-col py-8 px-6 z-50">
+<div class="mb-12">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-sm">hub</span>
+</div>
+<div>
+<h1 class="text-lg font-medium text-[#2a3439] dark:text-slate-100 tracking-tighter">Club Hub</h1>
+<p class="text-[10px] text-[#565e74] dark:text-slate-400 font-inter leading-relaxed tracking-tight font-normal">Management Platform</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-4 px-4 py-3 text-[#565e74]/70 dark:text-slate-500 font-inter text-sm leading-relaxed tracking-tight font-normal hover:text-[#2a3439] dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#565e74]/70 dark:text-slate-500 font-inter text-sm leading-relaxed tracking-tight font-normal hover:text-[#2a3439] dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="group">group</span>
+                Memberships
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#565e74]/70 dark:text-slate-500 font-inter text-sm leading-relaxed tracking-tight font-normal hover:text-[#2a3439] dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="payments">payments</span>
+                Financials
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#2a3439] dark:text-white font-medium border-r-2 border-[#565e74] font-inter text-sm leading-relaxed tracking-tight hover:bg-white/50 transition-colors ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_today">calendar_today</span>
+                Calendar
+            </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#565e74]/70 dark:text-slate-500 font-inter text-sm leading-relaxed tracking-tight font-normal hover:text-[#2a3439] dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-800/50 transition-colors ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+                Settings
+            </a>
+</nav>
+<div class="mt-auto pt-8">
+<div class="flex items-center gap-3 p-3 bg-surface-container-lowest rounded-xl">
+<img alt="Student Profile Avatar" class="w-8 h-8 rounded-full object-cover" data-alt="Clean minimalist headshot of a student against a neutral soft-lit studio background for a professional profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU_ARW7na9JNkYxUwnP1dMThGicrAe62NPiglr6wrgRhhTRyM18cqZnDB9d6BlMnT0w_cMrjwrp1PD_JpeitHzF1_J4K3HKbZwtUMnNPqNFm0qDf1-m7QD4cyMWw8BJlcjLDZtejq4a0YGFSICNc0Ag7KaIw49yx63sHuL7AhcKoj5TEYaxedKt4_OKHb9Tt7KTxwLy-Tprf08wLrQVJCeNjN42ut1GXhWo7EwOS4OTVRWliKqR3SxX-YVKL8LY_kE9MiG9nxJAPQ"/>
+<div class="overflow-hidden">
+<p class="text-xs font-semibold truncate text-on-surface">Alex Rivera</p>
+<p class="text-[10px] text-on-surface-variant truncate">Computer Science '25</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-64 h-16 bg-[#f7f9fb]/80 dark:bg-slate-950/80 backdrop-blur-md flex justify-between items-center px-12 z-40">
+<div class="flex items-center gap-2">
+<span class="font-inter text-xs font-medium tracking-widest uppercase text-[#565e74] dark:text-slate-400">Calendar</span>
+<span class="text-[#a9b4b9] text-[10px]">/</span>
+<span class="font-inter text-xs font-medium tracking-widest uppercase text-[#2a3439] dark:text-white">October 2023</span>
+</div>
+<div class="flex items-center gap-8">
+<div class="relative group">
+<span class="material-symbols-outlined text-[#565e74] dark:text-slate-400 cursor-pointer hover:opacity-70 transition-opacity" data-icon="search">search</span>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#565e74] dark:text-slate-400 cursor-pointer hover:opacity-70 transition-opacity" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-[#565e74] dark:text-slate-400 cursor-pointer hover:opacity-70 transition-opacity" data-icon="help_outline">help_outline</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pl-64 pt-16 min-h-screen">
+<div class="px-12 py-10 max-w-7xl mx-auto">
+<!-- Breadcrumb Header Area -->
+<div class="mb-12">
+<p class="text-[10px] font-inter tracking-widest uppercase text-on-surface-variant mb-2">Schedule Overview</p>
+<h2 class="text-3xl font-medium tracking-tight text-on-surface">Your Academic Social Pulse</h2>
+</div>
+<div class="grid grid-cols-12 gap-8">
+<!-- Left Column: The Monthly Visual -->
+<div class="col-span-12 lg:col-span-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 transition-all">
+<div class="flex items-center justify-between mb-10">
+<h3 class="text-lg font-medium text-on-surface">October 2023</h3>
+<div class="flex gap-2">
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Calendar Header -->
+<div class="calendar-grid mb-4">
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Mon</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Tue</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Wed</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Thu</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Fri</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Sat</div>
+<div class="text-center text-[10px] font-semibold text-on-surface-variant tracking-widest uppercase">Sun</div>
+</div>
+<!-- Calendar Cells -->
+<div class="calendar-grid gap-1">
+<!-- Previous Month Fill -->
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">25</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">26</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">27</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">28</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">29</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant/30 text-xs font-medium">30</div>
+<!-- October Start -->
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">1</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">2</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">3</div>
+<div class="h-24 p-3 bg-surface-container-low text-on-surface text-xs font-medium relative border-l-2 border-primary">
+                                4
+                                <div class="mt-2 text-[9px] leading-tight text-primary font-bold truncate">IEEE Workshop</div>
+</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">5</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">6</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">7</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">8</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">9</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">10</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">11</div>
+<div class="h-24 p-3 bg-surface-container-low text-on-surface text-xs font-medium border-l-2 border-error">
+                                12
+                                <div class="mt-2 text-[9px] leading-tight text-error font-bold truncate">Project Proposal</div>
+</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">13</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">14</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">15</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">16</div>
+<!-- Today Indicator -->
+<div class="h-24 p-3 bg-surface-container text-on-surface text-xs font-bold border-l-2 border-primary shadow-sm">
+                                17
+                                <div class="mt-2 text-[9px] leading-tight text-primary font-bold">Today</div>
+</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">18</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">19</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">20</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">21</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">22</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">23</div>
+<div class="h-24 p-3 bg-surface-container-low text-on-surface text-xs font-medium border-l-2 border-primary">
+                                24
+                                <div class="mt-2 text-[9px] leading-tight text-primary font-bold truncate">Debate Night</div>
+</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">25</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">26</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">27</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">28</div>
+<div class="h-24 p-3 bg-surface text-on-surface-variant text-xs font-medium">29</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Agenda & Highlights -->
+<div class="col-span-12 lg:col-span-4 space-y-8">
+<!-- Upcoming Agenda -->
+<div class="bg-surface-container p-8 rounded-xl">
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-sm font-semibold tracking-widest uppercase text-on-surface-variant">Upcoming</h4>
+<span class="text-[10px] text-primary font-medium cursor-pointer hover:underline">View All</span>
+</div>
+<div class="space-y-6">
+<!-- Agenda Item 1 -->
+<div class="flex gap-4 group">
+<div class="flex-none w-12 text-center">
+<span class="block text-lg font-bold text-on-surface leading-none">19</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Oct</span>
+</div>
+<div class="flex-1 border-l border-outline-variant pl-4 py-1">
+<p class="text-[10px] font-bold text-primary tracking-widest uppercase mb-1">Meeting</p>
+<h5 class="text-sm font-medium text-on-surface group-hover:text-primary transition-colors">Chess Club Finals Prep</h5>
+<p class="text-xs text-on-surface-variant mt-1">Student Center, Room 402</p>
+</div>
+</div>
+<!-- Agenda Item 2 -->
+<div class="flex gap-4 group">
+<div class="flex-none w-12 text-center">
+<span class="block text-lg font-bold text-on-surface leading-none">22</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Oct</span>
+</div>
+<div class="flex-1 border-l border-outline-variant pl-4 py-1">
+<p class="text-[10px] font-bold text-error tracking-widest uppercase mb-1">Deadline</p>
+<h5 class="text-sm font-medium text-on-surface group-hover:text-error transition-colors">Research Grant Apps</h5>
+<p class="text-xs text-on-surface-variant mt-1">Online Portal Submission</p>
+</div>
+</div>
+<!-- Agenda Item 3 -->
+<div class="flex gap-4 group">
+<div class="flex-none w-12 text-center">
+<span class="block text-lg font-bold text-on-surface leading-none">24</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Oct</span>
+</div>
+<div class="flex-1 border-l border-outline-variant pl-4 py-1">
+<p class="text-[10px] font-bold text-primary tracking-widest uppercase mb-1">Event</p>
+<h5 class="text-sm font-medium text-on-surface group-hover:text-primary transition-colors">Varsity Debate Night</h5>
+<p class="text-xs text-on-surface-variant mt-1">Auditorium A</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter / Stats Section (Asymmetric) -->
+<div class="bg-surface-container-highest p-8 rounded-xl overflow-hidden relative group">
+<div class="relative z-10">
+<h4 class="text-sm font-semibold tracking-widest uppercase text-on-surface-variant mb-6">Participation</h4>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-xs text-on-surface">Clubs Engaged</span>
+<span class="text-sm font-bold text-primary">04</span>
+</div>
+<div class="w-full bg-outline-variant/20 h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[65%]"></div>
+</div>
+<p class="text-[10px] text-on-surface-variant leading-relaxed">
+                                    You have 3 more meetings this month compared to September. Keep track of your commitments.
+                                </p>
+</div>
+</div>
+<!-- Background Texture -->
+<div class="absolute -bottom-8 -right-8 w-32 h-32 bg-primary/5 rounded-full blur-2xl"></div>
+</div>
+<!-- Deadline Card -->
+<div class="bg-on-surface p-8 rounded-xl text-surface">
+<span class="material-symbols-outlined text-tertiary-fixed text-3xl mb-4" data-icon="auto_awesome">auto_awesome</span>
+<h4 class="text-lg font-medium leading-tight mb-2">Focus on Applications</h4>
+<p class="text-xs text-surface/70 leading-relaxed mb-6">
+                            Three membership renewals are due in the next 10 days. Ensure your financials are in order.
+                        </p>
+<div class="flex items-center gap-2 group cursor-pointer">
+<span class="text-xs font-bold tracking-widest uppercase text-tertiary-fixed">Review Tasks</span>
+<span class="material-symbols-outlined text-xs transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Focus/Bento Moment -->
+<section class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-2 relative h-48 rounded-xl overflow-hidden group">
+<img alt="Collaboration Space" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A modern minimalist student lounge with sleek furniture, warm architectural lighting, and floor-to-ceiling windows showing a blurred campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHTtLbFGLB1-l5kWGPptNfCP7A8XnEUmVqdVQFrGzrFexAkfMeOr2EP8Nr2svufx87bvhx5HYdY_yHT068estcKDZemNGhWYCrMXfqRMhSrqlX2ptNpPaGCDgg67EtxaaqlVec_tCnfnRG09vfLoCCPwk5adqXuSwhN8R8iEQJzi2V0l5k_U1DgZQwnq17IvJHF2DXRbjWXNjQQbAQ6AXKk5i0tgi_cYLp1NW2C0LQIGsTscLiDnFQKv6dMwvFpFBAqHVJ3uK0Hjk"/>
+<div class="absolute inset-0 bg-on-surface/40 flex flex-col justify-end p-8">
+<p class="text-[10px] font-bold tracking-widest uppercase text-primary-fixed mb-1">Campus Spotlight</p>
+<h3 class="text-xl font-medium text-surface">Annual Tech Symposium is next week.</h3>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-center">
+<h4 class="text-xs font-bold tracking-widest uppercase text-on-surface-variant mb-4">Availability</h4>
+<div class="flex items-end gap-1 mb-2">
+<div class="w-2 h-8 bg-primary/20 rounded-full"></div>
+<div class="w-2 h-12 bg-primary/40 rounded-full"></div>
+<div class="w-2 h-6 bg-primary/20 rounded-full"></div>
+<div class="w-2 h-16 bg-primary rounded-full"></div>
+<div class="w-2 h-10 bg-primary/30 rounded-full"></div>
+<div class="w-2 h-4 bg-primary/10 rounded-full"></div>
+<div class="w-2 h-12 bg-primary/40 rounded-full"></div>
+</div>
+<p class="text-xs text-on-surface-variant">Peak schedule density: Thursdays</p>
+</div>
+</section>
+</div>
+</main>
+</body></html>

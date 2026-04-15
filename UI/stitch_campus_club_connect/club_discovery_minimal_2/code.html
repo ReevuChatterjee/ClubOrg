@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#4a5167",
+                    "surface-container-low": "#f0f4f7",
+                    "surface": "#f7f9fb",
+                    "on-primary-fixed": "#373f54",
+                    "surface-tint": "#565e74",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#d3e4fe",
+                    "on-surface-variant": "#566166",
+                    "on-background": "#2a3439",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "on-secondary": "#f7f9ff",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "tertiary-dim": "#465467",
+                    "secondary-fixed": "#d3e4fe",
+                    "inverse-on-surface": "#9a9d9f",
+                    "inverse-surface": "#0b0f10",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "on-tertiary-container": "#414f62",
+                    "primary-dim": "#4a5268",
+                    "primary-container": "#dae2fd",
+                    "secondary": "#506076",
+                    "on-primary": "#f7f7ff",
+                    "tertiary-container": "#cfdef5",
+                    "secondary-dim": "#44546a",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary-fixed-variant": "#535b71",
+                    "error-dim": "#4e0309",
+                    "on-tertiary": "#f7f9ff",
+                    "on-secondary-fixed": "#314055",
+                    "on-error-container": "#752121",
+                    "on-surface": "#2a3439",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "primary-fixed": "#dae2fd",
+                    "inverse-primary": "#dae2fd",
+                    "error": "#9f403d",
+                    "background": "#f7f9fb",
+                    "surface-container-highest": "#d9e4ea",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "error-container": "#fe8983",
+                    "tertiary": "#526073",
+                    "outline": "#717c82",
+                    "surface-container": "#e8eff3",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "surface-variant": "#d9e4ea",
+                    "outline-variant": "#a9b4b9",
+                    "surface-container-high": "#e1e9ee",
+                    "on-error": "#fff7f6",
+                    "tertiary-fixed": "#cfdef5",
+                    "surface-dim": "#cfdce3",
+                    "primary": "#565e74",
+                    "on-secondary-container": "#435368"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        .glass-panel {
+            background: rgba(247, 249, 251, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .hairline-border {
+            border: 0.5px solid rgba(169, 180, 185, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="w-full sticky top-0 z-50 bg-slate-50 dark:bg-slate-950 border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm flex items-center justify-between px-6 h-16 w-full font-sans text-sm tracking-tight">
+<div class="flex items-center gap-8">
+<span class="text-lg font-semibold tracking-tighter text-slate-900 dark:text-slate-50">ClubFlow</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-slate-900 dark:text-slate-50 font-medium" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors px-2 py-1 rounded" href="#">Members</a>
+<a class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors px-2 py-1 rounded" href="#">Events</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="bg-surface-container-low border-none rounded-lg pl-10 pr-4 py-1.5 w-64 focus:ring-1 focus:ring-primary text-xs outline-none" placeholder="Quick search..." type="text"/>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors rounded-lg">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors rounded-lg">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ml-2 border border-outline-variant/20">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Close up minimalist portrait of a professional student with neutral expression, clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmpggnxmZ2e30wLrly35pbWnTq_I3RVu_bVcffgE4b8ihXSuqDXJFrdd8Cz5p9kcuQrQAphgZVgLmapfcGCE9SpN9v0OzZOL3ACueloC83JIjeFC1Mqzgi2qGSTp3IQTbSf9zToVGG0mRqGO8OAoEKZSFfdFnR32WqGorxK0etaqVgfKOxMh6s-XxROqvJxgxCKl_sehx9LHVq_pwzyCzdFxfV9KNf9ODon4It6VdccuHdfBj4-06QOugIPR1z8sxu4sbjvhzuUtc"/>
+</div>
+</div>
+</div>
+</header>
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r bg-slate-50/50 dark:bg-slate-950/50 flex flex-col py-8 px-4 gap-y-2 z-40">
+<div class="mb-8 px-4">
+<h2 class="text-slate-900 dark:text-slate-50 font-bold uppercase tracking-widest text-[11px]">Management</h2>
+<p class="text-[11px] text-slate-500">Club Admin</p>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/80 dark:hover:bg-slate-800/80 transition-all duration-200 rounded-lg group" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-sans text-[13px] tracking-wide uppercase">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-900 dark:text-slate-50 border-r-2 border-slate-900 dark:border-slate-50 bg-white dark:bg-slate-900 transition-all duration-200 rounded-l-lg group" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-sans text-[13px] tracking-wide uppercase">Discover</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/80 dark:hover:bg-slate-800/80 transition-all duration-200 rounded-lg group" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-sans text-[13px] tracking-wide uppercase">Members</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/80 dark:hover:bg-slate-800/80 transition-all duration-200 rounded-lg group" href="#">
+<span class="material-symbols-outlined">event</span>
+<span class="font-sans text-[13px] tracking-wide uppercase">Events</span>
+</a>
+</nav>
+<div class="mt-8 px-4">
+<button class="w-full bg-primary text-on-primary py-2 rounded-lg text-[13px] font-medium tracking-wide uppercase flex items-center justify-center gap-2">
+<span class="material-symbols-outlined !text-sm">add</span>
+                    New Event
+                </button>
+</div>
+<footer class="mt-auto px-4 border-t border-slate-200/50 pt-4">
+<a class="flex items-center gap-3 py-2 text-slate-500 hover:text-slate-900 transition-colors" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-[13px] uppercase tracking-wide">Help Center</span>
+</a>
+</footer>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 p-12 bg-surface">
+<!-- Context Breadcrumb -->
+<div class="mb-2">
+<span class="text-[10px] uppercase tracking-[0.1em] text-on-surface-variant font-medium">Ecosystem / Explorer</span>
+</div>
+<header class="mb-12">
+<h1 class="text-4xl font-bold tracking-tight text-on-surface mb-2">Club Discovery</h1>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">Explore the diverse landscape of student organizations. Find your community, develop new skills, and shape your campus experience.</p>
+</header>
+<!-- Search and Filter Bar -->
+<section class="mb-16 space-y-6">
+<div class="relative max-w-3xl">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-lowest hairline-border rounded-xl py-4 pl-12 pr-6 text-base focus:ring-1 focus:ring-primary outline-none transition-all shadow-sm" placeholder="Search by name, mission, or keywords..." type="text"/>
+</div>
+<div class="flex flex-wrap items-center gap-8">
+<div class="flex items-center gap-4">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Category</span>
+<div class="flex gap-2">
+<button class="px-4 py-1.5 text-xs bg-surface-container-lowest hairline-border rounded-full hover:bg-surface-container-high transition-colors">Technology</button>
+<button class="px-4 py-1.5 text-xs bg-primary text-on-primary rounded-full">Creative Arts</button>
+<button class="px-4 py-1.5 text-xs bg-surface-container-lowest hairline-border rounded-full hover:bg-surface-container-high transition-colors">Athletics</button>
+<button class="px-4 py-1.5 text-xs bg-surface-container-lowest hairline-border rounded-full hover:bg-surface-container-high transition-colors">Academic</button>
+</div>
+</div>
+<div class="h-4 w-px bg-outline-variant/30"></div>
+<div class="flex items-center gap-4">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Status</span>
+<div class="flex gap-2">
+<button class="px-4 py-1.5 text-xs bg-surface-container-lowest hairline-border rounded-full hover:bg-surface-container-high transition-colors flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                Recruiting
+                            </button>
+<button class="px-4 py-1.5 text-xs bg-surface-container-lowest hairline-border rounded-full hover:bg-surface-container-high transition-colors">Closed</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Club Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">code</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Open Now</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">Turing Society</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        A collective of developers and researchers focused on building open-source infrastructure for the student body.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Engineering</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Software</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs rounded-lg hover:opacity-90 transition-opacity">Apply</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">palette</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Open Now</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">Studio 101</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        Exploring the intersection of modern aesthetics and traditional craftsmanship. Weekly exhibitions and workshops.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Design</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Fine Arts</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs rounded-lg hover:opacity-90 transition-opacity">Apply</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-outline">Closed</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">Venture Core</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        Bridging the gap between academic theory and venture capital. Student-led investment analysis and networking.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Finance</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Business</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface-variant text-xs rounded-lg cursor-not-allowed">Waitlist</button>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">public</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Open Now</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">Model UN</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        Simulating international diplomacy. Training students in speech, negotiation, and global policy frameworks.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Politics</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Speech</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs rounded-lg hover:opacity-90 transition-opacity">Apply</button>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">history_edu</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Open Now</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">Philosophia</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        Deep dive discussions into metaphysics and ethics. Weekly reading groups and coffee house debates.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Humanities</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Literature</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs rounded-lg hover:opacity-90 transition-opacity">Apply</button>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="bg-surface-container-lowest hairline-border rounded-xl p-8 hover:shadow-lg transition-all group flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">fitness_center</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Open Now</span>
+</div>
+<h3 class="text-xl font-semibold mb-3">The Peaks</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-grow">
+                        Outdoor adventure club. Monthly excursions to national parks and local trail systems for hiking and climbing.
+                    </p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Adventure</span>
+<span class="text-[10px] px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant font-medium">Social</span>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<a class="text-xs font-medium text-primary hover:underline underline-offset-4" href="#">View Details</a>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs rounded-lg hover:opacity-90 transition-opacity">Apply</button>
+</div>
+</article>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="flex justify-between items-center px-12 py-8 mt-auto w-full bg-slate-50 dark:bg-slate-950 border-t border-slate-200/50 dark:border-slate-800/50 font-sans text-xs tracking-normal text-slate-400 dark:text-slate-600">
+<div class="flex items-center gap-8">
+<span class="font-medium text-slate-500">© 2024 ClubFlow Systems</span>
+<div class="flex gap-4">
+<a class="hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Privacy</a>
+<a class="hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Terms</a>
+<a class="hover:underline decoration-slate-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Support</a>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div>
+<span>All systems operational</span>
+</div>
+</footer>
+</body></html>

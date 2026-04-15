@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#fe8983",
+                        "on-primary-fixed": "#373f54",
+                        "tertiary": "#526073",
+                        "on-secondary-fixed-variant": "#4d5d73",
+                        "surface-tint": "#565e74",
+                        "tertiary-fixed-dim": "#c1d0e6",
+                        "surface-container": "#e8eff3",
+                        "on-secondary-container": "#435368",
+                        "on-tertiary-container": "#414f62",
+                        "primary-container": "#dae2fd",
+                        "surface-container-highest": "#d9e4ea",
+                        "outline-variant": "#a9b4b9",
+                        "background": "#f7f9fb",
+                        "on-tertiary-fixed-variant": "#4a596c",
+                        "primary-dim": "#4a5268",
+                        "inverse-on-surface": "#9a9d9f",
+                        "tertiary-container": "#cfdef5",
+                        "surface-container-low": "#f0f4f7",
+                        "primary": "#565e74",
+                        "on-primary": "#f7f7ff",
+                        "inverse-surface": "#0b0f10",
+                        "surface-bright": "#f7f9fb",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-primary-container": "#4a5167",
+                        "on-secondary": "#f7f9ff",
+                        "error-dim": "#4e0309",
+                        "tertiary-fixed": "#cfdef5",
+                        "surface-variant": "#d9e4ea",
+                        "on-error-container": "#752121",
+                        "on-secondary-fixed": "#314055",
+                        "secondary": "#506076",
+                        "on-surface-variant": "#566166",
+                        "surface-dim": "#cfdce3",
+                        "surface": "#f7f9fb",
+                        "on-tertiary-fixed": "#2e3d4e",
+                        "on-surface": "#2a3439",
+                        "primary-fixed": "#dae2fd",
+                        "secondary-fixed-dim": "#c5d6f0",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "secondary-dim": "#44546a",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#9f403d",
+                        "tertiary-dim": "#465467",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-error": "#fff7f6",
+                        "secondary-container": "#d3e4fe",
+                        "outline": "#717c82",
+                        "inverse-primary": "#dae2fd",
+                        "on-tertiary": "#f7f9ff",
+                        "surface-container-high": "#e1e9ee",
+                        "on-background": "#2a3439"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .ghost-border {
+            border: 0.5px solid rgba(169, 180, 185, 0.2);
+        }
+        .glass-panel {
+            background: rgba(247, 249, 251, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- SideNavBar Integration -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-slate-200/50 bg-slate-50/50 dark:bg-slate-950/50 flex flex-col py-8 px-4 gap-y-2 z-50">
+<div class="mb-10 px-2">
+<h1 class="text-slate-900 dark:text-slate-50 font-bold text-xl tracking-tighter">ClubFlow</h1>
+<p class="font-sans text-[11px] tracking-widest uppercase text-slate-500 mt-1">Management / Club Admin</p>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 font-sans text-[13px] tracking-wide uppercase hover:text-slate-900 hover:bg-slate-100/80 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-900 dark:text-slate-50 border-r-2 border-slate-900 dark:border-slate-50 bg-white dark:bg-slate-900 font-sans text-[13px] tracking-wide uppercase" href="#">
+<span class="material-symbols-outlined">group</span>
+                Members
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 font-sans text-[13px] tracking-wide uppercase hover:text-slate-900 hover:bg-slate-100/80 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">event</span>
+                Events
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 font-sans text-[13px] tracking-wide uppercase hover:text-slate-900 hover:bg-slate-100/80 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">payments</span>
+                Finances
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 font-sans text-[13px] tracking-wide uppercase hover:text-slate-900 hover:bg-slate-100/80 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">description</span>
+                Documents
+            </a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-200/50">
+<button class="w-full flex items-center justify-center gap-2 bg-primary text-on-primary py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-sm">add</span>
+                New Event
+            </button>
+<a class="mt-4 flex items-center gap-3 px-3 py-2 text-slate-400 font-sans text-[13px] tracking-wide uppercase hover:underline" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+                Help Center
+            </a>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 min-h-screen flex flex-col">
+<!-- TopNavBar Integration -->
+<header class="w-full sticky top-0 z-40 bg-slate-50 dark:bg-slate-950 border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm flex items-center justify-between px-12 h-16">
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container-low px-4 py-1.5 rounded-full ghost-border">
+<span class="material-symbols-outlined text-slate-400 text-lg mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-on-surface placeholder-slate-400 w-64" placeholder="Search resources..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-5">
+<button class="text-slate-600 hover:text-slate-900 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-slate-600 hover:text-slate-900 transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-slate-200">
+<img class="h-full w-full object-cover" data-alt="close-up portrait of a professional man in a minimalist studio setting with clean neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzgy3ti0kKbr0Bx0E5t1JZzJgAdV2ZamygE2hA7hykRi5FgP8ld1XQMpUxxmmTmc7M-C78pMXL_oWGGRs-vByBZR3MVWud5rGBQein6YpDPQxekiEgZGlhKKyVUwCZ3uz3W_BxFvsAgYlmB0gLHbNRqzsho0cw4a48gcaVIVC73bN9GULLmdJrYqNRF9PYJJweLxQA64vBKkd6nv3G4qP5hOeTqzdGX_y3e4-dMUnbnELSucwNllLvKq1F3JGDM5XI7_i_Sf8gBmo"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="flex-1 px-12 py-10 max-w-7xl">
+<!-- Context Breadcrumb -->
+<div class="mb-8">
+<span class="font-sans text-[11px] tracking-[0.05em] uppercase text-on-surface-variant">Members / Organizations / The Robotics Collective</span>
+</div>
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-16">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-emerald-100/50">Active</span>
+<span class="text-on-surface-variant font-sans text-xs tracking-tight">Est. 2021</span>
+</div>
+<h2 class="text-5xl font-medium text-on-surface tracking-[-0.04em] mb-4">The Robotics Collective</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">Pioneering the intersection of mechanical engineering and artificial intelligence through hands-on collaborative projects.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-3 bg-surface-container-highest text-on-surface font-medium rounded-lg hover:bg-slate-200 transition-all">Save for Later</button>
+<button class="px-8 py-3 bg-primary text-on-primary font-medium rounded-lg hover:opacity-90 transition-all shadow-sm">Apply to Join</button>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-12 gap-12">
+<!-- Left Column: About & Gallery -->
+<div class="col-span-12 lg:col-span-8 space-y-16">
+<!-- About Section -->
+<section>
+<h3 class="font-sans text-[11px] tracking-[0.08em] uppercase text-on-surface-variant mb-6 border-b border-surface-container-high pb-2">About the Organization</h3>
+<div class="bg-surface-container-low p-8 rounded-xl ghost-border leading-relaxed text-on-surface">
+<p class="mb-4">The Robotics Collective is a multidisciplinary hub for students and professionals dedicated to the advancement of autonomous systems. Our mission is to provide the resources, mentorship, and collaborative environment necessary to transition theoretical concepts into physical reality.</p>
+<p>From drone swarm optimization to surgical robotic arms, our members work across a spectrum of cutting-edge applications. We prioritize open-source collaboration and ethical development in all our technical pursuits.</p>
+</div>
+</section>
+<!-- Member Gallery Bento -->
+<section>
+<h3 class="font-sans text-[11px] tracking-[0.08em] uppercase text-on-surface-variant mb-6 border-b border-surface-container-high pb-2">Member Gallery</h3>
+<div class="grid grid-cols-3 gap-4 h-[400px]">
+<div class="col-span-2 row-span-2 relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover" data-alt="professional engineer working on a high-tech robotic arm in a brightly lit modern laboratory with blue accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrtPD0EBJnIfUBBJICpVThQP5lX4ojbb3Cq3NxFO6TcxHV30yPd2s3sM1ceiY-4b5iGw9F2LVDbd4Q3FLwGh3zrJH9xFPKiJ8Pbe-kLvSu4jnPk30xixEuA-6l1mroXjSDsigP8AW7U5G8ya_G8cKsS0ty-j8ulMrfKNJZ0j9WR7_TWEhNTWUGeOrRjEdyRSqoiwJ9Fv9_RAobwjCTSKMW1gsnsMOa-09oMk4RtqmKhWt0pT__F_0hg8sD_eRMteIACRskJmMkwpM"/>
+</div>
+<div class="relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover" data-alt="close up of a sophisticated humanoid robot hand with intricate mechanical details against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr97O1X2V0-HUwxKchjEVTLPIsKvQIN2Vg1aJBPkx_2vO_vLDHKjoisHnkIT4If1HCww1tRJ3504UF0j-YczV0AqWJh3Y67S7ujpo4qEy6y8CqRs9ntFf9Yv57pbH5XMqEA9lEnH6GuIyQmonqg1rmnAEy_5II3IDdFYrmVvvcT72x09RT7P_5UbYUIvVgpT_Zs9Tg48NIZ3rj-P_jyOkmbRN9nGIMbpyYFtScx0rWv7RZmxFtcGJ8HCG9MyaCQquH3-PJdMd6LxI"/>
+</div>
+<div class="relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover" data-alt="group of students discussing around a table with laptops and circuit boards in a creative coworking space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8fxEP4iRyFQ0rmzn8D9YBkDAPyFBy95lHpAHtBtxMgVL8E4EuNJ7DG1axbXHFm_DLA_XJyHbY2SZeZ57Hflmrf6Pz3HZvjk0gbUcYdUmlrTeRwd3Ymu_4AN1WJNXxHQt9UQx9rO4v5IypUaMvMdYEDL4U5Q--4oOQoAhCs8W6bsv2Uz1i3AH44DOWGqU4OUktCOl1Q_g1xRbUXfKA0EhfCG1dNmjAf-8rhGBJ1tf5Tv9ITiT56SGDfl1biim4fTedWRHOIUc9_b4"/>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Events & Info -->
+<div class="col-span-12 lg:col-span-4 space-y-12">
+<!-- Events List -->
+<section>
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-sans text-[11px] tracking-[0.08em] uppercase text-on-surface-variant">Upcoming Events</h3>
+<button class="text-primary text-xs font-medium hover:underline">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Event Card 1 -->
+<div class="group bg-surface-container-lowest p-5 rounded-xl ghost-border hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-3">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase bg-primary-container px-2 py-0.5 rounded">Workshop</span>
+<span class="text-xs text-on-surface-variant font-medium">OCT 24</span>
+</div>
+<h4 class="font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">Neural Network Architecture</h4>
+<p class="text-xs text-on-surface-variant leading-normal">Deep dive into transformer models for computer vision applications.</p>
+</div>
+<!-- Event Card 2 -->
+<div class="group bg-surface-container-lowest p-5 rounded-xl ghost-border hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-3">
+<span class="text-[10px] font-bold text-tertiary tracking-widest uppercase bg-tertiary-container px-2 py-0.5 rounded">Seminar</span>
+<span class="text-xs text-on-surface-variant font-medium">NOV 02</span>
+</div>
+<h4 class="font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">The Future of Automation</h4>
+<p class="text-xs text-on-surface-variant leading-normal">Guest lecture by Dr. Aris Thorne on ethical robotics in public spaces.</p>
+</div>
+<!-- Event Card 3 -->
+<div class="group bg-surface-container-lowest p-5 rounded-xl ghost-border hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-3">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase bg-primary-container px-2 py-0.5 rounded">Lab Day</span>
+<span class="text-xs text-on-surface-variant font-medium">NOV 15</span>
+</div>
+<h4 class="font-medium text-on-surface mb-2 group-hover:text-primary transition-colors">Drone Flight Testing</h4>
+<p class="text-xs text-on-surface-variant leading-normal">Testing swarm coordination algorithms at the North Campus Field.</p>
+</div>
+</div>
+</section>
+<!-- Organization Stats Card -->
+<section class="bg-on-surface p-8 rounded-2xl text-on-primary">
+<h3 class="font-sans text-[11px] tracking-[0.1em] uppercase opacity-60 mb-8">At a Glance</h3>
+<div class="space-y-8">
+<div class="flex items-center justify-between">
+<span class="text-sm opacity-70">Total Members</span>
+<span class="text-xl font-semibold">142</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-sm opacity-70">Active Projects</span>
+<span class="text-xl font-semibold">18</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-sm opacity-70">Founded</span>
+<span class="text-xl font-semibold">2021</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-sm opacity-70">Tier</span>
+<span class="text-xl font-semibold">Elite</span>
+</div>
+</div>
+<div class="mt-10 pt-8 border-t border-white/10">
+<div class="flex -space-x-3">
+<img class="h-10 w-10 rounded-full border-2 border-on-surface object-cover" data-alt="close up headshot of a diverse team member with a warm professional smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQZslczzbIlWjqpAy2cgPlot7S0ApaIsbBIeU1LBUZm2DmemfUOAj82jHuXUF6IHkSDWdHG6akiUwNJtECbQECekNdmVwJUPSpsRsDIvDsBv1-pHnKi7pukxxph92DnnaAlRRhIztJEqodWXIuR2j2twMCDjtY7pOm4JWdXQPu_mehszdSjnc9KYG1yexlyQ2cJy-WabBP9aYz1qpbUjU3Jsu2RSHxs-atGv4JVhTinkKpiKlcqxIpWUKEymsGxV8N-QDh8e_cCQc"/>
+<img class="h-10 w-10 rounded-full border-2 border-on-surface object-cover" data-alt="close up headshot of a smiling young professional with clear lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQD1ShgS6g1pYAHMOjSpqmW0I0lNWQLWL9a-3CPKVYEVcUjUL0IxN7MS8dYqrrHbG7gVWj1iZWC6HQoZ9cWQ383kKU60dK3Kl_EZw4uCI6PFlDbfv3n5f1TRQUOOC1AD75R9VcimtiLTYarubGALmc_oJ0VyJ6unNqwBigU1uZXmYyfonwaXS478NfeX8EivuglRiSJ0T4hIWGufDP6pzIufsYGC0VSM0h-gxyvk4W-nzhA7xJI3YBr9qTG65wDNFmEfFpICmMvtU"/>
+<img class="h-10 w-10 rounded-full border-2 border-on-surface object-cover" data-alt="headshot of a smiling professional woman in a bright clean setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu40Kc2rObdVKhIRy_WXeSqetAOUfyczZrPp01foQISTs0g5-OFEaRRGQ8PPhm1iXv96N2wxXr8uZGLnXT63TJkIQIWfCw5UJHuI5J8Z4bTaKEFAJTYl4LTmm-TkSm5skFfgIY0oFvX_8SJCZ7rjUF-tCv5b8bBSmYSuNBzKi-De8Wm9h0Pqg7jJYMivclMellbPpq3M8ObDolMN2WmNpuHKqYafqrLJIElxboNDpiCIHT4zC2iIa3H6vGq32tWzdJMFtupYmx7ho"/>
+<div class="h-10 w-10 rounded-full border-2 border-on-surface bg-primary flex items-center justify-center text-[10px] font-bold">+139</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<!-- Footer Integration -->
+<footer class="w-full py-8 border-t border-slate-200/50 dark:border-slate-800/50 bg-slate-50 dark:bg-slate-950 flex justify-between items-center px-12 mt-auto">
+<span class="font-sans text-xs tracking-normal text-slate-400 dark:text-slate-600">© 2024 ClubFlow Systems</span>
+<div class="flex gap-8">
+<a class="font-sans text-xs tracking-normal text-slate-400 dark:text-slate-500 hover:underline decoration-slate-300 transition-opacity" href="#">Privacy</a>
+<a class="font-sans text-xs tracking-normal text-slate-400 dark:text-slate-500 hover:underline decoration-slate-300 transition-opacity" href="#">Terms</a>
+<a class="font-sans text-xs tracking-normal text-slate-400 dark:text-slate-500 hover:underline decoration-slate-300 transition-opacity" href="#">Support</a>
+</div>
+</footer>
+</main>
+</body></html>

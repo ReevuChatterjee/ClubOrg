@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Event | ClubCentral</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#a9b4b9",
+                    "error-dim": "#4e0309",
+                    "on-tertiary": "#f7f9ff",
+                    "error-container": "#fe8983",
+                    "surface-container-low": "#f0f4f7",
+                    "on-error-container": "#752121",
+                    "secondary-dim": "#44546a",
+                    "surface-container": "#e8eff3",
+                    "surface-container-highest": "#d9e4ea",
+                    "surface-variant": "#d9e4ea",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "on-error": "#fff7f6",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "tertiary": "#526073",
+                    "surface": "#f7f9fb",
+                    "primary-dim": "#4a5268",
+                    "on-primary-fixed-variant": "#535b71",
+                    "on-surface-variant": "#566166",
+                    "background": "#f7f9fb",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "inverse-surface": "#0b0f10",
+                    "outline": "#717c82",
+                    "surface-bright": "#f7f9fb",
+                    "on-secondary": "#f7f9ff",
+                    "primary-fixed": "#dae2fd",
+                    "surface-container-high": "#e1e9ee",
+                    "surface-tint": "#565e74",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "on-primary-container": "#4a5167",
+                    "on-background": "#2a3439",
+                    "on-surface": "#2a3439",
+                    "inverse-on-surface": "#9a9d9f",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "on-secondary-container": "#435368",
+                    "on-primary-fixed": "#373f54",
+                    "error": "#9f403d",
+                    "secondary": "#506076",
+                    "on-secondary-fixed": "#314055",
+                    "primary-container": "#dae2fd",
+                    "tertiary-dim": "#465467",
+                    "surface-dim": "#cfdce3",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "primary": "#565e74",
+                    "secondary-container": "#d3e4fe",
+                    "on-primary": "#f7f7ff",
+                    "on-tertiary-container": "#414f62",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#cfdef5",
+                    "inverse-primary": "#dae2fd",
+                    "tertiary-container": "#cfdef5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            headline: ['Inter', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+            label: ['Inter', 'sans-serif'],
+          }
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f7f9fb;
+        color: #2a3439;
+        -webkit-font-smoothing: antialiased;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .glass-modal {
+        background: rgba(247, 249, 251, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      .ghost-border {
+        border: 0.5px solid rgba(169, 180, 185, 0.2);
+      }
+      .letter-spacing-tight { letter-spacing: -0.04em; }
+      .letter-spacing-label { letter-spacing: 0.05em; }
+    </style>
+</head>
+<body class="flex min-h-screen">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-100 dark:bg-slate-900 flex flex-col p-6 z-40">
+<div class="flex items-center gap-3 mb-10">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" data-icon="hub">hub</span>
+</div>
+<div>
+<h2 class="text-sm font-bold uppercase text-slate-900 dark:text-slate-100 tracking-widest">Admin Portal</h2>
+<p class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant opacity-70">Elite Management</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="grid_view">grid_view</span>
+<span class="text-xs font-medium uppercase tracking-widest">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-50 font-medium rounded-lg group shadow-sm" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_today">calendar_today</span>
+<span class="text-xs font-medium uppercase tracking-widest">Calendar</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="bar_chart">bar_chart</span>
+<span class="text-xs font-medium uppercase tracking-widest">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="folder">folder</span>
+<span class="text-xs font-medium uppercase tracking-widest">Resources</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="history">history</span>
+<span class="text-xs font-medium uppercase tracking-widest">Audit Log</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 space-y-1 border-t border-slate-200/50">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="help_outline">help_outline</span>
+<span class="text-xs font-medium uppercase tracking-widest">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+<span class="text-xs font-medium uppercase tracking-widest">Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-64 min-h-screen flex flex-col relative overflow-hidden">
+<!-- TopAppBar Shell (suppressed primary links for task-focus) -->
+<header class="fixed top-0 right-0 left-64 z-30 bg-slate-50/80 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-12 py-5 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-xs font-medium tracking-[0.2em] uppercase text-on-surface-variant">Events</span>
+<span class="text-outline-variant opacity-40">/</span>
+<span class="text-sm font-semibold tracking-tight text-on-surface">Create New Event</span>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-slate-600 hover:text-slate-900 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-slate-600 hover:text-slate-900 transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img alt="Admin Profile" class="w-full h-full object-cover" data-alt="close up of a professional studio headshot of an executive administrator with neutral expression and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBul45POn-8lATZO-cByHW7Fep386aCCF7XYlb1snlzmp8p0LnW_By0EMUeMwxUfigv0EB20Tp3Rrx2N7lwpzqFwQS5B2vADZNQXzXR72vd4mR92iIjttfs-W8QiQmoIHOUSrXeUo-hr9UDwXkqKmRhqt07gKjpNiAPqLQVw8l2sb8fgHz9M1xK3ZT7QAWqshau8r32dFh1872Z7rsNxZVFBq_eYsWZXjjL9nUtDLa2oimpzx0ZM8g-hjv3lQnFop9f509kvl_KAps"/>
+</div>
+</div>
+</div>
+<div class="bg-slate-200/50 h-[1px] w-full"></div>
+</header>
+<!-- Focused Form Container -->
+<div class="flex-1 mt-20 px-12 py-12 max-w-[960px] w-full">
+<div class="mb-12">
+<h1 class="text-4xl font-bold tracking-tighter text-on-surface mb-2">Create Event</h1>
+<p class="text-on-surface-variant font-body leading-relaxed max-w-lg">Define the parameters for your next club gathering. All changes are saved as a draft until published.</p>
+</div>
+<form class="space-y-20">
+<!-- Section 1: Basic Info -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Basic Info</h3>
+<p class="text-[13px] text-on-surface-variant leading-relaxed">The identity and primary classification of your event.</p>
+</div>
+<div class="md:col-span-8 space-y-6">
+<div class="space-y-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Event Name</label>
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg px-4 py-3 text-sm placeholder:text-outline-variant/60 transition-all outline-none" placeholder="e.g. Annual Charity Gala 2024" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Category</label>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg px-4 py-3 text-sm appearance-none outline-none">
+<option>Select a category</option>
+<option>Social Gathering</option>
+<option>Workshop</option>
+<option>Finance Review</option>
+<option>Fundraiser</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Schedule -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Schedule</h3>
+<p class="text-[13px] text-on-surface-variant leading-relaxed">Set the timeline. Ensure time zones are adjusted for remote members.</p>
+</div>
+<div class="md:col-span-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-2 md:col-span-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Event Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg px-4 py-3 text-sm outline-none" type="date"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline-variant" data-icon="calendar_month">calendar_month</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Start Time</label>
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg px-4 py-3 text-sm outline-none" type="time"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">End Time</label>
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg px-4 py-3 text-sm outline-none" type="time"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Logistics -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Logistics</h3>
+<p class="text-[13px] text-on-surface-variant leading-relaxed">Where will this take place? Physical venues or virtual link.</p>
+</div>
+<div class="md:col-span-8 space-y-6">
+<div class="flex items-center gap-8 p-1 bg-surface-container w-fit rounded-xl ghost-border">
+<button class="px-6 py-2 rounded-lg text-[11px] font-bold uppercase tracking-widest bg-surface-container-lowest text-on-surface shadow-sm" type="button">Physical</button>
+<button class="px-6 py-2 rounded-lg text-[11px] font-bold uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors" type="button">Virtual</button>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Address / Meeting Link</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/20 focus:ring-primary rounded-lg pl-12 pr-4 py-3 text-sm outline-none" placeholder="Enter street address or Zoom/Meet URL" type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant" data-icon="location_on">location_on</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Details -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Details</h3>
+<p class="text-[13px] text-on-surface-variant leading-relaxed">A compelling description to encourage attendance.</p>
+</div>
+<div class="md:col-span-8">
+<div class="bg-surface-container-lowest ring-1 ring-outline-variant/20 rounded-lg overflow-hidden">
+<div class="flex items-center gap-2 px-4 py-2 border-b border-surface-container">
+<button class="p-1.5 hover:bg-surface-container rounded text-on-surface-variant" type="button"><span class="material-symbols-outlined text-lg" data-icon="format_bold">format_bold</span></button>
+<button class="p-1.5 hover:bg-surface-container rounded text-on-surface-variant" type="button"><span class="material-symbols-outlined text-lg" data-icon="format_italic">format_italic</span></button>
+<button class="p-1.5 hover:bg-surface-container rounded text-on-surface-variant" type="button"><span class="material-symbols-outlined text-lg" data-icon="format_list_bulleted">format_list_bulleted</span></button>
+<div class="w-px h-4 bg-surface-container mx-1"></div>
+<button class="p-1.5 hover:bg-surface-container rounded text-on-surface-variant" type="button"><span class="material-symbols-outlined text-lg" data-icon="link">link</span></button>
+</div>
+<textarea class="w-full bg-transparent border-none focus:ring-0 px-4 py-4 text-sm resize-none" placeholder="Describe the event purpose, speakers, and agenda..." rows="6"></textarea>
+</div>
+</div>
+</section>
+<!-- Section 5: Media -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Media</h3>
+<p class="text-[13px] text-on-surface-variant leading-relaxed">Visuals are key for engagement. Optimal ratio 16:9.</p>
+</div>
+<div class="md:col-span-8">
+<div class="relative group">
+<div class="w-full aspect-video rounded-xl border-2 border-dashed border-outline-variant/30 bg-surface-container-low flex flex-col items-center justify-center gap-3 cursor-pointer hover:bg-surface-container hover:border-primary/40 transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="cloud_upload">cloud_upload</span>
+</div>
+<div class="text-center">
+<p class="text-sm font-medium text-on-surface">Click to upload cover image</p>
+<p class="text-[11px] uppercase tracking-wider text-on-surface-variant mt-1">PNG, JPG up to 10MB</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</form>
+<!-- Sticky Footer Actions -->
+<div class="sticky bottom-0 left-0 right-0 py-8 bg-surface/80 backdrop-blur-sm mt-16 border-t border-surface-container-high">
+<div class="flex justify-end items-center gap-6">
+<button class="text-xs font-bold uppercase tracking-[0.1em] text-on-surface-variant hover:text-on-surface transition-colors px-6 py-3" type="button">
+                        Cancel
+                    </button>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg text-xs font-bold uppercase tracking-[0.1em] hover:opacity-90 transition-opacity flex items-center gap-3 shadow-lg shadow-primary/10" type="submit">
+                        Publish Event
+                        <span class="material-symbols-outlined text-sm" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Background Accents (Asymmetry) -->
+<div class="absolute -right-24 -top-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute right-20 bottom-40 w-48 h-48 bg-tertiary/5 rounded-full blur-2xl pointer-events-none"></div>
+</main>
+</body></html>

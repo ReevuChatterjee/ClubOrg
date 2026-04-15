@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#dae2fd",
+                    "inverse-surface": "#0b0f10",
+                    "on-primary-fixed": "#373f54",
+                    "on-tertiary-fixed": "#2e3d4e",
+                    "on-secondary-container": "#435368",
+                    "inverse-primary": "#dae2fd",
+                    "on-surface": "#2a3439",
+                    "surface": "#f7f9fb",
+                    "on-primary": "#f7f7ff",
+                    "error": "#9f403d",
+                    "tertiary-fixed": "#cfdef5",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#fff7f6",
+                    "primary-container": "#dae2fd",
+                    "secondary-dim": "#44546a",
+                    "error-dim": "#4e0309",
+                    "on-secondary-fixed": "#314055",
+                    "secondary-fixed-dim": "#c5d6f0",
+                    "primary": "#565e74",
+                    "surface-container": "#e8eff3",
+                    "on-tertiary-fixed-variant": "#4a596c",
+                    "error-container": "#fe8983",
+                    "background": "#f7f9fb",
+                    "on-primary-container": "#4a5167",
+                    "on-tertiary": "#f7f9ff",
+                    "on-surface-variant": "#566166",
+                    "surface-container-high": "#e1e9ee",
+                    "secondary-container": "#d3e4fe",
+                    "primary-dim": "#4a5268",
+                    "tertiary-dim": "#465467",
+                    "surface-variant": "#d9e4ea",
+                    "on-primary-fixed-variant": "#535b71",
+                    "on-error-container": "#752121",
+                    "tertiary-container": "#cfdef5",
+                    "tertiary-fixed-dim": "#c1d0e6",
+                    "secondary": "#506076",
+                    "outline": "#717c82",
+                    "outline-variant": "#a9b4b9",
+                    "on-secondary-fixed-variant": "#4d5d73",
+                    "surface-bright": "#f7f9fb",
+                    "on-tertiary-container": "#414f62",
+                    "on-secondary": "#f7f9ff",
+                    "surface-tint": "#565e74",
+                    "inverse-on-surface": "#9a9d9f",
+                    "surface-dim": "#cfdce3",
+                    "surface-container-low": "#f0f4f7",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-background": "#2a3439",
+                    "surface-container-highest": "#d9e4ea",
+                    "tertiary": "#526073"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .thin-border { border: 0.5px solid rgba(169, 180, 185, 0.2); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f7f9fb] dark:bg-slate-900 flex justify-between items-center h-16 px-8 w-full font-['Inter'] leading-relaxed tracking-tight text-sm transition-colors duration-200 ease-in-out">
+<div class="flex items-center gap-12">
+<span class="text-lg font-medium tracking-tighter text-[#2a3439] dark:text-slate-200">Resource Hub</span>
+<div class="hidden md:flex gap-8">
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors" href="#">Dashboard</a>
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors" href="#">Events</a>
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors" href="#">Members</a>
+<a class="text-[#565e74]/70 dark:text-slate-400 hover:text-[#2a3439] transition-colors" href="#">Forum</a>
+<a class="text-[#2a3439] dark:text-white border-b-2 border-[#565e74] pb-1 font-medium" href="#">Resources</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-[#565e74]">
+<span class="material-symbols-outlined cursor-pointer hover:bg-[#f0f4f7] p-2 rounded-lg transition-colors" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-[#f0f4f7] p-2 rounded-lg transition-colors" data-icon="settings">settings</span>
+</div>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-lg font-medium text-xs tracking-wide hover:opacity-90 transition-opacity">Upload</button>
+<img alt="User profile" class="w-8 h-8 rounded-full bg-surface-container-high" data-alt="close-up portrait of a professional individual with a friendly expression in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbx9nM_WNi9BcjBooJXTPKGVGqLe0YJ1D0wx23BBIrnhdvEA1D5gErUwkLM_rtt7XxnlBHiTAd6-XiIHWooTF6q8hYinMu8iR9akdfVetruMBXylsuMp1d50QQAA3tS5lPd0SuWvhDN03c60kBthoFcJVm8TqpmvojVSozAawS9l925_HR_T0tAK3N_DS7Et0McdKp2f-awLnK67M3M3B5_-rMhXyHeJ3Y-DJwDtqgooZ3HEq_k0a_RdDYoKuaMj1PGxRy8DeU8g8"/>
+</div>
+</nav>
+<div class="pt-24 pb-12 px-8 flex gap-8 max-w-[1600px] mx-auto">
+<!-- SideNav: Filtered for Desktop -->
+<aside class="hidden lg:flex flex-col w-64 shrink-0 gap-6">
+<div class="flex flex-col gap-2 px-4 font-['Inter'] text-[0.875rem] leading-[1.6]">
+<div class="mb-4">
+<h2 class="font-medium text-[#2a3439] text-sm tracking-tight mb-1">Resource Directory</h2>
+<span class="text-xs text-outline opacity-60">v2.4.0</span>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 bg-[#ffffff] dark:bg-slate-800 text-[#2a3439] dark:text-white rounded-md font-medium shadow-sm transition-transform hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="folder_open">folder_open</span>
+<span>All Resources</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] dark:text-slate-400 opacity-80 hover:opacity-100 transition-transform hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_stories">auto_stories</span>
+<span>Guides</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] dark:text-slate-400 opacity-80 hover:opacity-100 transition-transform hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="description">description</span>
+<span>Templates</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] dark:text-slate-400 opacity-80 hover:opacity-100 transition-transform hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="gavel">gavel</span>
+<span>Legal</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] dark:text-slate-400 opacity-80 hover:opacity-100 transition-transform hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="history">history</span>
+<span>Archives</span>
+</a>
+</nav>
+<div class="mt-8 pt-8 border-t border-outline-variant/20 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] opacity-80 hover:opacity-100 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="help">help</span>
+<span>Help Center</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#565e74] opacity-80 hover:opacity-100 transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+<span>Contact Support</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 min-w-0">
+<!-- Context Breadcrumb -->
+<div class="mb-6">
+<span class="text-[0.65rem] font-bold uppercase tracking-widest text-on-surface-variant">Resources / Core Modules</span>
+</div>
+<!-- Core Resources: Bento Grid -->
+<section class="mb-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-lowest thin-border p-8 transition-all hover:bg-white hover:shadow-xl hover:shadow-on-surface/[0.02]">
+<div class="flex flex-col h-full justify-between gap-12">
+<div>
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="menu_book">menu_book</span>
+<h3 class="text-xl font-medium tracking-tight text-on-surface mb-2">Club Handbook 2024</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed max-w-xs">The definitive guide for leadership transitions, compliance, and governance.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-xs font-medium uppercase tracking-wider">Download PDF</button>
+<span class="text-xs text-outline italic">Updated 2 days ago</span>
+</div>
+</div>
+<div class="absolute -right-8 -bottom-8 opacity-[0.03] group-hover:opacity-[0.07] transition-opacity">
+<span class="material-symbols-outlined text-[160px]" data-icon="library_books">library_books</span>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-lowest thin-border p-8 transition-all hover:bg-white hover:shadow-xl hover:shadow-on-surface/[0.02]">
+<div class="flex flex-col h-full justify-between gap-12">
+<div>
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="calendar_today">calendar_today</span>
+<h3 class="text-xl font-medium tracking-tight text-on-surface mb-2">Event Planning 101</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed max-w-xs">Standardized workflows for venue booking, risk assessment, and logistics.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-surface-container-highest text-on-surface px-4 py-2 rounded text-xs font-medium uppercase tracking-wider hover:bg-surface-variant transition-colors">View Guide</button>
+<span class="text-xs text-outline italic">12.4 MB</span>
+</div>
+</div>
+<div class="absolute -right-8 -bottom-8 opacity-[0.03] group-hover:opacity-[0.07] transition-opacity">
+<span class="material-symbols-outlined text-[160px]" data-icon="celebration">celebration</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Document Library -->
+<section class="bg-surface-container-low rounded-xl p-8">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-lg font-medium tracking-tight text-on-surface">Document Library</h2>
+<p class="text-xs text-on-surface-variant mt-1">Foundational templates for club operations</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-white rounded-md transition-colors"><span class="material-symbols-outlined" data-icon="grid_view">grid_view</span></button>
+<button class="p-2 bg-white text-primary rounded-md shadow-sm"><span class="material-symbols-outlined" data-icon="list">list</span></button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<!-- List Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg thin-border hover:translate-x-1 transition-transform cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-red-50 flex items-center justify-center text-red-600">
+<span class="material-symbols-outlined" data-icon="picture_as_pdf">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="text-sm font-medium text-on-surface group-hover:text-primary transition-colors">Constitution Template</h4>
+<p class="text-[0.7rem] text-outline uppercase tracking-wider mt-0.5">PDF Document • 1.2 MB</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-xs text-on-surface-variant hidden md:block">Mar 12, 2024</span>
+<span class="material-symbols-outlined text-outline hover:text-on-surface transition-colors" data-icon="more_vert">more_vert</span>
+</div>
+</div>
+<!-- List Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg thin-border hover:translate-x-1 transition-transform cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-green-50 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined" data-icon="table_chart">table_chart</span>
+</div>
+<div>
+<h4 class="text-sm font-medium text-on-surface group-hover:text-primary transition-colors">Budget Sheet</h4>
+<p class="text-[0.7rem] text-outline uppercase tracking-wider mt-0.5">XLSX Spreadsheet • 456 KB</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-xs text-on-surface-variant hidden md:block">Jan 28, 2024</span>
+<span class="material-symbols-outlined text-outline hover:text-on-surface transition-colors" data-icon="more_vert">more_vert</span>
+</div>
+</div>
+<!-- List Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg thin-border hover:translate-x-1 transition-transform cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-blue-50 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined" data-icon="image">image</span>
+</div>
+<div>
+<h4 class="text-sm font-medium text-on-surface group-hover:text-primary transition-colors">Marketing Assets</h4>
+<p class="text-[0.7rem] text-outline uppercase tracking-wider mt-0.5">ZIP Archive • 124.8 MB</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-xs text-on-surface-variant hidden md:block">Feb 05, 2024</span>
+<span class="material-symbols-outlined text-outline hover:text-on-surface transition-colors" data-icon="more_vert">more_vert</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Right Sidebar: Quick Search & Campus Directory -->
+<aside class="hidden xl:flex flex-col w-72 shrink-0 gap-8">
+<!-- Search -->
+<div class="bg-surface-container rounded-xl p-6">
+<h3 class="text-[0.7rem] font-bold uppercase tracking-widest text-on-surface-variant mb-4">Quick Search</h3>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-lg" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border-0 rounded-lg pl-10 py-2 text-sm focus:ring-1 focus:ring-primary/20 placeholder:text-outline/50 transition-shadow" placeholder="Search resources..." type="text"/>
+</div>
+</div>
+<!-- Campus Directory -->
+<div class="bg-surface-container-lowest thin-border rounded-xl p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-[0.7rem] font-bold uppercase tracking-widest text-on-surface-variant">Campus Directory</h3>
+<span class="material-symbols-outlined text-sm text-outline" data-icon="lan">lan</span>
+</div>
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<span class="text-[0.65rem] font-bold text-primary/60 uppercase">Administration</span>
+<div class="flex flex-col gap-2 mt-2">
+<a class="group flex items-center justify-between py-1" href="#">
+<span class="text-sm text-on-surface group-hover:text-primary transition-colors">Student Life Office</span>
+<span class="material-symbols-outlined text-xs text-outline opacity-0 group-hover:opacity-100" data-icon="open_in_new">open_in_new</span>
+</a>
+<div class="h-[1px] w-full bg-surface-container"></div>
+<a class="group flex items-center justify-between py-1" href="#">
+<span class="text-sm text-on-surface group-hover:text-primary transition-colors">Finance &amp; Treasury</span>
+<span class="material-symbols-outlined text-xs text-outline opacity-0 group-hover:opacity-100" data-icon="open_in_new">open_in_new</span>
+</a>
+<div class="h-[1px] w-full bg-surface-container"></div>
+<a class="group flex items-center justify-between py-1" href="#">
+<span class="text-sm text-on-surface group-hover:text-primary transition-colors">Campus Security</span>
+<span class="material-symbols-outlined text-xs text-outline opacity-0 group-hover:opacity-100" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[0.65rem] font-bold text-primary/60 uppercase">Facilities</span>
+<div class="flex flex-col gap-2 mt-2">
+<a class="group flex items-center justify-between py-1" href="#">
+<span class="text-sm text-on-surface group-hover:text-primary transition-colors">Room Bookings</span>
+<span class="material-symbols-outlined text-xs text-outline opacity-0 group-hover:opacity-100" data-icon="open_in_new">open_in_new</span>
+</a>
+<div class="h-[1px] w-full bg-surface-container"></div>
+<a class="group flex items-center justify-between py-1" href="#">
+<span class="text-sm text-on-surface group-hover:text-primary transition-colors">AV Support</span>
+<span class="material-symbols-outlined text-xs text-outline opacity-0 group-hover:opacity-100" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-2 text-[0.7rem] font-bold uppercase tracking-widest text-outline hover:text-primary border-t border-outline-variant/10 pt-4 transition-colors">
+                    View Full Directory
+                </button>
+</div>
+<!-- Ad-hoc Info Card -->
+<div class="rounded-xl bg-primary p-6 text-on-primary">
+<span class="material-symbols-outlined text-3xl mb-4" data-icon="auto_awesome">auto_awesome</span>
+<h4 class="text-sm font-semibold mb-2">Need a custom form?</h4>
+<p class="text-xs opacity-80 leading-relaxed mb-4">Request specific templates or legal reviews from the central hub team.</p>
+<a class="text-xs font-bold underline underline-offset-4 decoration-on-primary/40" href="#">Open Request Portal</a>
+</div>
+</aside>
+</div>
+<!-- Mobile Bottom Nav -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-lowest flex justify-around items-center py-3 border-t border-outline-variant/10 z-50">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" data-icon="folder_special">folder_special</span>
+<span class="text-[10px] font-medium">Resources</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="text-[10px]">Events</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="text-[10px]">Profile</span>
+</a>
+</nav>
+</body></html>
